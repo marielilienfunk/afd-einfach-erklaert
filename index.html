@@ -69,6 +69,17 @@
   .chip[aria-pressed="true"]{background:var(--ink);color:#fff}
   .chip:focus-visible,.card:focus-visible,.btn:focus-visible{outline:3px solid #8c93e6;outline-offset:3px}
   .spacer{flex:1}
+  .cat-select{display:none;position:relative;align-items:center;gap:10px;flex:1;height:46px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff}
+  .cat-select .dot{width:13px;height:13px;border-radius:50%;flex:none;background:var(--bg,#fff)}
+  .cat-select select{appearance:none;-webkit-appearance:none;flex:1;min-width:0;height:100%;border:0;background:transparent;color:inherit;font:inherit;font-size:16px;font-weight:600;padding:0 28px 0 0;cursor:pointer;outline:none}
+  .cat-select select option{color:#111}
+  .cat-select .chev{position:absolute;right:16px;width:18px;height:18px;pointer-events:none}
+  .cat-select:focus-within{outline:3px solid #8c93e6;outline-offset:2px}
+  /* Nach-oben-Knopf */
+  .to-top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom, 0px));z-index:20;width:50px;height:50px;border:0;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.22);opacity:0;transform:translateY(12px) scale(.9);pointer-events:none;transition:opacity .25s,transform .25s}
+  .to-top.show{opacity:1;transform:none;pointer-events:auto}
+  .to-top svg{width:22px;height:22px}
+  .to-top:focus-visible{outline:3px solid #8c93e6;outline-offset:3px}
   .count{font-size:13px;color:var(--muted)}
 
   /* Grid + Cards */
@@ -153,12 +164,11 @@
     .wrap{padding:0 18px}
     .nav .links{display:none}
     .hero{padding-top:28px}
-    .toolbar .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-    .toolbar .wrap::-webkit-scrollbar{display:none}
-    .chip{flex:none}
+    .chip{display:none}
+    .cat-select{display:flex}
     .count{display:none}
     .spacer{flex:0 0 0}
-    .grid{grid-template-columns:1fr}
+    .grid{grid-template-columns:minmax(0,1fr)}
     .poster{justify-self:stretch;max-width:none;border-radius:18px}
     .poster.open{--cut:18%}
     .under{padding:4.5cqw;gap:1.6cqw}
@@ -215,6 +225,7 @@
 
 <nav class="toolbar" aria-label="Themen filtern" id="karten">
   <div class="wrap" id="chips">
+    <label class="cat-select"><span class="dot" id="catDot"></span><select id="catSel" aria-label="Thema wählen"></select><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></label>
     <span class="spacer"></span>
     <span class="count" id="count"></span>
   </div>
@@ -247,6 +258,7 @@
 
 </div>
 
+<button class="to-top" id="toTop" type="button" aria-label="Nach oben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>
 const PDF = "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf";
 
@@ -355,24 +367,39 @@ const mk = (key, label, bg) => {
   const b = document.createElement("button");
   b.type = "button"; b.className = "chip" + (bg ? "" : " all"); b.dataset.key = key;
   b.innerHTML = (bg ? `<span class="dot" style="--bg:${bg}"></span>` : "") + label;
-  b.addEventListener("click", () => {
-    filter(key);
-    // nach jedem Filterklick zum Anfang der Karten springen (direkt unter die Filterleiste)
-    const bar = document.querySelector(".toolbar");
-    const y = grid.getBoundingClientRect().top + scrollY - bar.offsetHeight - 16;
-    if (scrollY > y) scrollTo({ top: y, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-  });
+  b.addEventListener("click", () => choose(key));
   chips.insertBefore(b, spacer);
+  const n = key === "all" ? CARDS.length : CARDS.filter(d => d.cat === key).length;
+  catSel.add(new Option(`${label} (${n})`, key));
 };
+const catSel = document.getElementById("catSel");
+const catDot = document.getElementById("catDot");
+catSel.addEventListener("change", () => choose(catSel.value));
+const smooth = () => calm.matches ? "auto" : "smooth";
+function choose(key){
+  filter(key);
+  // nach jeder Themenwahl zum Anfang der Karten springen (direkt unter die Filterleiste)
+  const bar = document.querySelector(".toolbar");
+  const y = grid.getBoundingClientRect().top + scrollY - bar.offsetHeight - 16;
+  if (scrollY > y) scrollTo({ top: y, behavior: smooth() });
+}
 mk("all", "Alle Themen");
 Object.entries(CATS).forEach(([k, v]) => { if (CARDS.some(d => d.cat === k)) mk(k, v.name, v.bg); });
 function filter(key){
   let n = 0;
   chips.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.key === key));
+  catSel.value = key;
+  catDot.style.setProperty("--bg", key === "all" ? "#fff" : CATS[key].bg);
   grid.querySelectorAll(".card").forEach(c => { const show = key === "all" || c.dataset.cat === key; c.hidden = !show; if (show) n++; });
   countEl.textContent = n + (n === 1 ? " Karte" : " Karten");
 }
 filter("all");
+
+// Nach-oben-Knopf: erscheint, sobald man an den Karten ist
+const toTop = document.getElementById("toTop");
+const showTop = () => toTop.classList.toggle("show", scrollY > grid.getBoundingClientRect().top + scrollY - innerHeight * .5);
+addEventListener("scroll", showTop, { passive: true }); showTop();
+toTop.addEventListener("click", () => scrollTo({ top: 0, behavior: smooth() }));
 
 // Jede Karte wackelt einmal kurz, wenn sie ins Bild kommt – als Hinweis „ich lasse mich umdrehen“
 if (!calm.matches && "IntersectionObserver" in window) {
