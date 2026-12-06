@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was will die AfD wirklich? – Das Wahlprogramm einfach erklärt</title>
+<meta name="description" content="Das AfD-Wahlprogramm zur Bundestagswahl 2025 in einfacher Sprache – mit dem Originaltext Wort für Wort daneben.">
+<style>
+  :root{
+    --ink:#111111; --muted:#7a7a7a; --soft:#f3f3f3; --line:#e6e6e6; --frame:#e8e8e8; --afd:#009ee0; --afd-ink:#06263d; --marker:#ffe94a;
+    --sans:"Helvetica Neue", "Inter", Helvetica, Arial, ui-sans-serif, system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--frame);color:var(--ink);font-family:var(--sans);line-height:1.45;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .page{max-width:1320px;margin:28px auto;background:#fff;border-radius:6px;overflow:clip}
+  .wrap{padding:0 56px}
+
+  /* Nav */
+  .nav{display:flex;align-items:center;gap:28px;padding:26px 56px}
+  .logo{width:22px;height:22px}
+  .nav a{font-size:13px;font-weight:500;text-decoration:none}
+  .nav .grow{flex:1}
+  .btn-o{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:13px;font-weight:500;padding:8px 14px;border:1px solid #d6d6d6;border-radius:10px;background:#fff;cursor:pointer;text-decoration:none;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+
+  /* Hero */
+  .hero{display:grid;grid-template-columns:minmax(420px,1fr) 1.2fr;gap:40px;padding:56px 56px 48px;align-items:center}
+  h1{font-size:clamp(44px,5vw,70px);line-height:.98;letter-spacing:-.055em;font-weight:600;margin:0 0 26px}
+  .lead{font-size:15px;line-height:1.5;max-width:36ch;margin:0;color:#333}
+  .hero-actions{display:flex;gap:10px;max-width:330px}
+  .btn{flex:1;display:inline-flex;justify-content:center;align-items:center;gap:8px;font:inherit;font-size:14px;font-weight:600;padding:13px 18px;border-radius:10px;border:0;background:var(--ink);color:#fff;cursor:pointer;text-decoration:none}
+  .btn-sq{width:46px;flex:none;display:grid;place-items:center;border-radius:10px;background:var(--soft);text-decoration:none}
+  .hero-note{font-size:12px;color:var(--muted);margin-top:14px;border-top:1px solid #222;padding-top:10px;max-width:330px}
+  /* Plakat zum Aufdecken */
+  .poster{position:relative;aspect-ratio:1/1;width:100%;max-width:560px;justify-self:end;border-radius:22px;overflow:hidden;cursor:pointer;--cut:64%;container-type:inline-size}
+  .poster.open{--cut:29%}
+  .under{position:absolute;inset:0;background:#111;color:#fff;padding:5cqw;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;gap:1.4cqw}
+  .under small{font-size:2.4cqw;color:#9a9a9a;margin-bottom:.4cqw}
+  .under span{font-size:3.3cqw;white-space:nowrap;font-weight:600;letter-spacing:-.035em;line-height:1.05}
+  .under mark{background:var(--marker);color:#111;padding:0 .18em;border-radius:3px}
+  .cover{position:absolute;inset:0;background:var(--afd);color:#fff;padding:30px;display:flex;flex-direction:column;
+    clip-path:polygon(0 0,100% 0,100% 100%,calc(100% - var(--cut)) 100%,0 var(--cut));transition:clip-path .7s cubic-bezier(.3,.8,.2,1)}
+  .cover small{align-self:flex-start;font-size:12.5px;font-weight:500;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 11px}
+  .cover b{font-size:clamp(44px,5.6vw,80px);line-height:.98;letter-spacing:-.055em;font-weight:600;margin-top:3%}
+  .flap{position:absolute;inset:0;pointer-events:none;background:linear-gradient(225deg,#e9f6fd 0%,#bfe3f6 45%,#8fcdee 100%);
+    clip-path:polygon(0 var(--cut),calc(100% - var(--cut)) 100%,calc(62.5% - var(--cut) * .625) calc(37.5% + var(--cut) * .625));transition:clip-path .7s cubic-bezier(.3,.8,.2,1),opacity .15s;filter:drop-shadow(6px -6px 10px rgba(0,0,0,.25))}
+  .poster-tag{position:absolute;right:30px;bottom:26px;font-size:12px;font-weight:600;background:#fff;color:#111;border-radius:999px;padding:6px 12px;transition:opacity .3s}
+  .poster.open .poster-tag{opacity:0}
+  .swoosh{position:absolute;left:27%;bottom:25%;width:25cqw;height:13.9cqw;transition:opacity .3s .7s,transform .4s .7s}
+  .swoosh-img{object-fit:contain;z-index:1}
+  .swoosh-img + svg.swoosh{display:none}
+  .poster.open .swoosh{opacity:0;transform:translate(10%,-10%);transition:opacity .2s,transform .3s}
+  @property --cut{syntax:"<percentage>";inherits:true;initial-value:64%}
+  .poster{--cut:64%}
+  .poster{transition:--cut .7s cubic-bezier(.3,.8,.2,1)}
+  @media (hover:hover){
+    .poster:hover{--cut:29%}
+    .poster:hover .poster-tag{opacity:0}
+    .poster:hover .swoosh{opacity:0;transform:translate(10%,-10%);transition:opacity .2s,transform .3s}
+  }
+
+  /* Toolbar */
+  .toolbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .toolbar .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+  .chip{font:inherit;font-size:13px;font-weight:500;border:0;background:var(--soft);color:var(--ink);padding:7px 13px 7px 8px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+  .chip .dot{width:14px;height:14px;border-radius:50%;background:var(--bg)}
+  .chip.all{padding-left:13px}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .chip:focus-visible,.card:focus-visible,.btn:focus-visible{outline:3px solid #8c93e6;outline-offset:3px}
+  .spacer{flex:1}
+  .count{font-size:13px;color:var(--muted)}
+
+  /* Grid + Cards */
+  main{padding:36px 56px 80px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;align-items:start}
+  .card{perspective:1800px;cursor:pointer;border-radius:26px;-webkit-tap-highlight-color:transparent}
+  .card[hidden]{display:none}
+  .inner{display:block;transition:transform .8s cubic-bezier(.2,.75,.2,1);transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
+  .face{border-radius:26px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+  .front{background:var(--soft)}
+  .back{background:#fff;color:#111;box-shadow:inset 0 0 0 2.5px var(--afd);transform:rotateY(180deg);padding:20px 22px}
+  .quote mark{background:var(--marker);color:#111;padding:0 .12em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  .card.flipped .inner{transform:rotateY(180deg)}
+  /* Höhe richtet sich nach der sichtbaren Seite */
+  .inner{position:relative}
+  .back{position:absolute;top:0;left:0;width:100%;height:100%}
+  .card.flipped .back{position:relative;height:auto}
+  .card.flipped .front{position:absolute;top:0;left:0;width:100%;height:100%}
+  @media (hover:hover){ .card:hover .hint{color:var(--ink)} }
+
+  .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .pill{font-size:11.5px;font-weight:500;background:#e4e4e4;border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .arrow{width:26px;height:26px;flex:none;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .3s}
+  .arrow svg{width:11px;height:11px}
+  .card:hover .back .arrow{transform:rotate(45deg)}
+  .head{padding:20px 22px 20px;flex:1;display:flex;flex-direction:column}
+  .front h2{font-size:27px;line-height:1.03;letter-spacing:-.045em;font-weight:600;margin:2px 0 12px}
+  .btns{display:flex;flex-wrap:wrap;gap:8px}
+  .more{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:12.5px;font-weight:600;color:var(--ink);background:#fff;border:0;border-radius:999px;padding:6px 12px 6px 10px;cursor:pointer}
+  .more:hover{background:#e9e9e9}
+  .more.you-btn{background:var(--bg)}
+  .more.you-btn:hover{background:var(--bg);filter:brightness(.95)}
+  .more:focus-visible{outline:3px solid #8c93e6;outline-offset:2px}
+  .more i{font-style:normal;display:inline-block;width:12px;text-align:center;transition:transform .3s}
+  .card.open-simple .m-simple i,.card.open-you .m-you i{transform:rotate(45deg)}
+  .reveal{overflow:hidden}
+  .reveal[hidden]{display:none}
+  .you p.simple{font-size:14px;line-height:1.5;color:#333;font-weight:400}
+  .you{margin-top:12px;background:#fff;border-radius:18px;padding:14px 16px 15px}
+  .you p{margin:0;font-size:14.5px;line-height:1.42;color:#111;font-weight:500}
+  .panel{position:relative;background:var(--bg);height:190px;display:grid;place-items:center}
+  .panel .cat{position:absolute;top:16px;right:16px;background:rgba(255,255,255,.55)}
+  .panel .ico{width:76px;height:76px}
+  .hint{margin-top:auto;padding-top:14px;font-size:12px;font-weight:500;color:var(--muted)}
+
+  .back .top .pill{background:#e4e4e4;color:#111}
+  .back .top .arrow{background:var(--soft)}
+  .back h4{font-size:12px;font-weight:500;color:var(--muted);margin:18px 0 4px}
+  .quote{font-size:17px;line-height:1.42;letter-spacing:-.015em;font-weight:500;margin:6px 0 0}
+  .quote p{margin:0 0 .65em}
+  .quote p:first-child::before{content:"„"}
+  .quote p:last-child::after{content:"“"}
+  .quote .gap{display:inline-block;color:var(--muted);font-size:13px;margin:0 0 .6em;background:var(--soft);border-radius:999px;padding:1px 9px}
+  .note{margin-top:12px;font-size:13px;line-height:1.45;color:#111;background:#e3f4fc;border-radius:16px;padding:12px 14px}
+  .note b{font-weight:600}
+  .src{margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px;color:var(--afd);font-weight:500}
+  .src a{color:#fff;background:var(--afd);font-weight:600;text-decoration:none;white-space:nowrap;padding:8px 13px;border-radius:10px}
+
+  /* About */
+  .about{background:var(--soft);padding:64px 56px}
+  .about .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .about .box{background:#fff;border-radius:22px;padding:24px}
+  .about h3{font-size:26px;line-height:1.05;letter-spacing:-.045em;font-weight:600;margin:0 0 12px}
+  .about p{margin:0 0 10px;color:#555;font-size:14px}
+  .about a{font-weight:600;color:#111}
+  .about .small{font-size:12px;color:var(--muted);margin:24px 0 0 24px}
+
+  @media (prefers-reduced-motion:reduce){ .inner,.arrow,.more i{transition:none} }
+  @media (max-width:900px){ .hero{grid-template-columns:1fr;gap:32px} .poster{order:-1} }
+  @media (max-width:760px){
+    .page{margin:0;border-radius:0}
+    .nav,.hero,main,.about{padding-left:18px;padding-right:18px}
+    .wrap{padding:0 18px}
+    .nav .links{display:none}
+    .hero{padding-top:28px}
+    .toolbar .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+    .toolbar .wrap::-webkit-scrollbar{display:none}
+    .chip{flex:none}
+    .count{display:none}
+    .spacer{flex:0 0 0}
+    .grid{grid-template-columns:1fr}
+    .poster{justify-self:stretch;max-width:none;border-radius:18px}
+    .poster.open{--cut:18%}
+    .under{padding:4.5cqw;gap:1.6cqw}
+    .under span{font-size:4cqw}
+    .under small{font-size:2.9cqw}
+    .cover{padding:20px}
+    .poster-tag{right:16px;bottom:16px}
+    .nav{padding-top:18px;padding-bottom:0}
+    .hero{padding-bottom:36px}
+    h1{font-size:clamp(38px,11vw,48px)}
+    main{padding-top:24px;padding-bottom:48px}
+    .front h2{font-size:25px}
+    .about{padding-top:40px;padding-bottom:40px}
+    .about .small{margin:20px 0 0 4px}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Seite">
+  <span class="grow"></span>
+  <a class="btn-o" href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf" target="_blank" rel="noopener">
+    <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6z M14 2v6h6" stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+    Original-PDF
+  </a>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>Einfach gesagt.<br>Wörtlich zitiert.<br><span style="background:linear-gradient(transparent 60%,var(--marker) 60%)">Aufgedeckt.</span></h1>
+    <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie übersetzt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf der Rückseite jeder Karte das Original, mit Seitenzahl.</p>
+
+  </div>
+  <div class="poster" id="poster" role="button" tabindex="0" aria-label="Plakat aufdecken">
+    <div class="under">
+      <small>Was wirklich drinsteht:</small>
+      <span><mark>„Remigration“</mark></span>
+      <span>Strafen <mark>ab 12 Jahren</mark></span>
+      <span>Zurück zur <mark>eigenen Währung</mark></span>
+      <span>Raus aus dem <mark>Klimaabkommen</mark></span>
+      <span>Kein <mark>Kinderrecht</mark> im Grundgesetz</span>
+    </div>
+    <div class="cover">
+      <small>Titel des AfD-Wahlprogramms 2025</small>
+      <b>Zeit für<br>Deutschland.</b>
+    </div>
+    <div class="flap"></div>
+    <img class="swoosh swoosh-img" src="afd-pfeil.png" alt="" aria-hidden="true" onerror="this.remove()">
+    <svg class="swoosh" viewBox="0 0 100 70" aria-hidden="true"><path d="M6 32C3 58 42 72 73 40L65 32C46 51 20 50 6 32Z" fill="#e30613"/><path d="M97 12 60 25 83 48Z" fill="#e30613" stroke="#e30613" stroke-width="3" stroke-linejoin="round"/></svg>
+    <span class="poster-tag">Ecke abziehen ↗</span>
+  </div>
+</header>
+
+<nav class="toolbar" aria-label="Themen filtern" id="karten">
+  <div class="wrap" id="chips">
+    <span class="spacer"></span>
+    <span class="count" id="count"></span>
+  </div>
+</nav>
+
+<main>
+  <div class="grid" id="grid"></div>
+</main>
+
+<section class="about" id="ueber">
+  <div class="cols">
+    <div class="box" id="pruefen">
+      <h3>Steht das wirklich so drin?</h3>
+      <p>Ja. Jedes Zitat auf der Rückseite ist <b>wörtlich</b> aus dem „Programm der Alternative für Deutschland für die Wahl zum 21. Deutschen Bundestag“. Die AfD hat es am 11. und 12. Januar 2025 in Riesa beschlossen.</p>
+      <p>Bei jeder Karte steht die Seitenzahl. Über „Im PDF prüfen“ kommst du direkt zur Stelle im Original.</p>
+    </div>
+    <div class="box">
+      <h3>Was ist von uns?</h3>
+      <p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Übersetzung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden.</p>
+      <p>Wo das Original gekürzt ist, steht […].</p>
+    </div>
+    <div class="box">
+      <h3>Selbst nachlesen</h3>
+      <p><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf" target="_blank" rel="noopener">Das ganze Wahlprogramm (PDF, afd.de) ↗</a></p>
+      <p><a href="https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/" target="_blank" rel="noopener">Die AfD erklärt von der Bundeszentrale für politische Bildung ↗</a></p>
+    </div>
+  </div>
+  <p class="small">Diese Seite ist eine kritische Einordnung und kein Angebot der AfD.</p>
+</section>
+
+</div>
+
+<script>
+const PDF = "https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf";
+
+const ICONS = {"suitcase": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M8 7v13M16 7v13\"/>", "idcard": "<rect x=\"2.5\" y=\"5\" width=\"19\" height=\"14\" rx=\"2\"/><circle cx=\"8.5\" cy=\"11\" r=\"2\"/><path d=\"M5.5 16c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4M14 10h4.5M14 13.5h3\"/>", "wallet": "<path d=\"M19 7V5.5A1.5 1.5 0 0 0 17.5 4h-12A2.5 2.5 0 0 0 3 6.5v11A2.5 2.5 0 0 0 5.5 20h14a1.5 1.5 0 0 0 1.5-1.5V15\"/><path d=\"M3 6.5A2.5 2.5 0 0 0 5.5 9h14A1.5 1.5 0 0 1 21 10.5V15h-4a2 2 0 0 1 0-4h4\"/>", "clipboard": "<rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4V3h6v1M9 10h6M9 14h6M9 18h3\"/>", "thermo": "<path d=\"M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z\"/><path d=\"M12 9v7\"/>", "factory": "<path d=\"M3 21V10l5 3V10l5 3V10l5 3V4h3v17z\"/><path d=\"M7 17h2M12 17h2M17 17h1\"/>", "unlock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 7.8-1.2M12 15v2\"/>", "stars": "<g fill=\"currentColor\" stroke=\"none\"><circle cx=\"12.00\" cy=\"4.50\" r=\"1.1\"/><circle cx=\"15.75\" cy=\"5.50\" r=\"1.1\"/><circle cx=\"18.50\" cy=\"8.25\" r=\"1.1\"/><circle cx=\"19.50\" cy=\"12.00\" r=\"1.1\"/><circle cx=\"18.50\" cy=\"15.75\" r=\"1.1\"/><circle cx=\"15.75\" cy=\"18.50\" r=\"1.1\"/><circle cx=\"12.00\" cy=\"19.50\" r=\"1.1\"/><circle cx=\"8.25\" cy=\"18.50\" r=\"1.1\"/><circle cx=\"5.50\" cy=\"15.75\" r=\"1.1\"/><circle cx=\"4.50\" cy=\"12.00\" r=\"1.1\"/><circle cx=\"5.50\" cy=\"8.25\" r=\"1.1\"/><circle cx=\"8.25\" cy=\"5.50\" r=\"1.1\"/></g>", "banknote": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2.6\"/><path d=\"M6 9.5v.01M18 14.5v.01\"/>", "scales": "<path d=\"M12 4v16M8 20h8M5 7h14M12 4.5 12 7\"/><path d=\"M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z\"/>", "shield": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z\"/>", "school": "<path d=\"M3 21h18M5 21V10l7-5 7 5v11\"/><path d=\"M10 21v-5h4v5M12 11.5v.01\"/>", "access": "<circle cx=\"12\" cy=\"4.5\" r=\"1.6\"/><path d=\"M5 8l7 1.5L19 8M12 9.5V14l-3.5 6.5M12 14l3.5 6.5\"/>", "users": "<circle cx=\"8\" cy=\"8\" r=\"3\"/><circle cx=\"16.5\" cy=\"9\" r=\"2.5\"/><path d=\"M2.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5M14 14.3c.8-.5 1.6-.8 2.5-.8 2.3 0 4.1 1.7 4.6 4.5\"/>", "paragraph": "<path d=\"M14 5.5C13.3 4.3 12.4 4 11.2 4 9.4 4 8.3 5 8.3 6.4c0 3.4 7.4 3.1 7.4 7 0 1.3-.9 2.3-2.4 2.6M10 18.5c.7 1.2 1.6 1.5 2.8 1.5 1.8 0 2.9-1 2.9-2.4 0-3.4-7.4-3.1-7.4-7 0-1.3.9-2.3 2.4-2.6\"/>", "pill": "<rect x=\"2.6\" y=\"8.5\" width=\"18.8\" height=\"7\" rx=\"3.5\" transform=\"rotate(-45 12 12)\"/><path d=\"M8.5 8.5l7 7\"/>", "stetho": "<path d=\"M5 3v5a4 4 0 0 0 8 0V3\"/><path d=\"M9 12v2a5 5 0 0 0 10 0v-1\"/><circle cx=\"19\" cy=\"10.5\" r=\"2\"/>", "gem": "<path d=\"M6 4h12l3 5-9 11L3 9z\"/><path d=\"M3 9h18M9.5 4 8 9l4 11 4-11-1.5-5\"/>", "stairs": "<path d=\"M3 20h5v-4.5h4.5V11H17V6.5h4\"/><path d=\"M3 20h18\"/>", "home": "<path d=\"M3.5 11 12 4l8.5 7\"/><path d=\"M5.5 9.5V20h13V9.5\"/><path d=\"M12 17.2s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.8-3 3.8z\"/>", "speech": "<path d=\"M4 5.5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9l-4.5 3.5v-3.5H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z\"/><path d=\"M12 8.5v5M9.8 9.7l4.4 2.6M14.2 9.7l-4.4 2.6\"/>", "door": "<path d=\"M5 21V4.5A1.5 1.5 0 0 1 6.5 3h11A1.5 1.5 0 0 1 19 4.5V21M3 21h18\"/><path d=\"M15 12.5v.01\"/>", "book": "<path d=\"M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13\"/>", "file": "<path d=\"M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z\"/><path d=\"M14 3v5h5M8.5 13h7M8.5 16.5h5\"/>", "umbrella": "<path d=\"M3 12a9 9 0 0 1 18 0z\"/><path d=\"M12 12v6.5a2 2 0 0 0 4 0M12 3v-.5\"/>", "boat": "<path d=\"M4 14h16l-2 4H6z\"/><path d=\"M12 14V4l5.5 7.5H12M3 21c1.5 0 2-.8 3-.8s1.5.8 3 .8 2-.8 3-.8 1.5.8 3 .8 2-.8 3-.8 1.5.8 3 .8\"/>", "helmet": "<path d=\"M4 17a8 8 0 0 1 16 0M2.5 17h19M10 9.5V7h4v2.5\"/>", "key": "<circle cx=\"8\" cy=\"15\" r=\"4\"/><path d=\"M11 12l8-8M16 7l2 2M14 9l1.5 1.5\"/>", "coins": "<ellipse cx=\"12\" cy=\"6\" rx=\"7\" ry=\"2.5\"/><path d=\"M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4\"/>", "wind": "<path d=\"M12 11v10M9.5 21h5\"/><circle cx=\"12\" cy=\"9.5\" r=\"1.3\"/><path d=\"M12 8.2V2.5M13.1 10.2l5 2.9M10.9 10.2l-5 2.9\"/>", "eye": "<path d=\"M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "ballot": "<path d=\"M4 11h16v9H4zM9 14.5h6M8 11V4h8v7M10 7.5l1.5 1.5 3-3\"/>", "dome": "<path d=\"M5 20v-7a7 7 0 0 1 14 0v7M3 20h18M12 6V3.5M10 20v-4a2 2 0 0 1 4 0v4\"/>", "board": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"12\" rx=\"1.5\"/><path d=\"M8 20l2-4M16 20l-2-4M7 8.5h6M7 11.5h4\"/>", "syringe": "<path d=\"M13.5 5.5l5 5-8 8-5-5z\"/><path d=\"M16 3l5 5M18.5 5.5 16 8M5.5 18.5 3 21M8 11l1.5 1.5M10.5 8.5 12 10\"/>", "leaf": "<path d=\"M5 19C5 10 10 5 20 4c-1 10-6 15-15 15z\"/><path d=\"M5 19 14 10\"/>", "globe": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z\"/>", "phone": "<rect x=\"6.5\" y=\"2.5\" width=\"11\" height=\"19\" rx=\"2\"/><path d=\"M10.5 18.5h3\"/>", "candle": "<path d=\"M9 21V11h6v10M7 21h10M12 11V9M12 7.5c-1.2-1-1.2-2.5 0-4 1.2 1.5 1.2 3 0 4z\"/>", "tv": "<rect x=\"3\" y=\"7\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M8 3l4 4 4-4\"/>"};
+const iconSVG = n => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>`;
+const CATS = {
+  migration: {name:"Migration",        bg:"#8fcdf0"},
+  geld:      {name:"Geld & Arbeit",    bg:"#ffe38a"},
+  klima:     {name:"Klima & Energie",  bg:"#f8bd8c"},
+  welt:      {name:"Europa & Welt",    bg:"#a8b6e6"},
+  demokratie:{name:"Demokratie",       bg:"#c9b0f0"},
+  schule:    {name:"Jugend & Schule",  bg:"#f2a6a2"},
+  frauen:    {name:"Frauen",           bg:"#eaa7d6"},
+  queer:     {name:"Queer",            bg:"#a6e0c8"},
+  religion:  {name:"Religion",         bg:"#e6d3b3"},
+  gesundheit:{name:"Gesundheit",       bg:"#d4e57a"},
+  medien:    {name:"Medien & Kultur",  bg:"#4fb2e6"}
+};
+const LENS = `<span class="arrow" aria-hidden="true"><svg viewBox="0 0 12 12"><circle cx="5" cy="5" r="3.3" stroke="#111" stroke-width="1.5" fill="none"/><path d="M7.5 7.5 10.5 10.5" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></svg></span>`;
+const ARROW = `<span class="arrow" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3 9l6-6M4 3h5v5" stroke="#111" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span>`;
+
+const CARDS = [{"cat": "migration", "icon": "suitcase", "title": "Viele Geflüchtete sollen Deutschland wieder verlassen.", "simple": "Die AfD nennt ihren Plan „Remigration“. Wer vor Krieg geflohen ist, soll zurück, sobald die AfD das Heimatland wieder für sicher hält – zum Beispiel Syrien. Das gilt auch für Menschen, die schon viele Jahre hier leben.", "you": "Vielleicht ist in deiner Klasse jemand, dessen Familie aus Syrien geflohen ist. Nach diesem Plan könnte sie ihr Recht verlieren, hierzubleiben. Eine Ausnahme für Familien, die gut eingelebt sind, steht nicht im Programm.", "quote": ["Unser Maßnahmenkatalog zur Umkehr dieses migrationspolitischen Staatsversagens heißt Remigration", "Wenn der Fluchtgrund entfällt – wie aktuell in Syrien –, endet der Schutzanspruch, der zeitlich begrenzt ist und keinesfalls eine Anwartschaft auf eine dauerhafte Einwanderung begründet. Hierzu sind umgehend Widerrufsverfahren einzuleiten"], "note": "„Remigration“ wurde zum Unwort des Jahres 2023 gewählt. In rechtsextremen Kreisen wird das Wort auch für Pläne benutzt, Menschen mit Migrationsgeschichte aus Deutschland zu drängen – selbst wenn sie deutsche Staatsbürger sind.", "marks": ["Remigration", "endet der Schutzanspruch", "umgehend Widerrufsverfahren einzuleiten"], "pdfpage": 102, "page": [101]}, {"cat": "migration", "icon": "idcard", "title": "Hier geboren heißt nicht mehr automatisch: deutsch.", "simple": "Heute wird ein Kind ausländischer Eltern, das in Deutschland geboren wird, oft automatisch Deutsch (wenn ein Elternteil schon lange hier lebt). Die AfD will das abschaffen. Deutsch soll man vor allem durch deutsche Eltern sein.", "you": "Hat keins deiner Eltern einen deutschen Pass, wärst du kein Deutscher und keine Deutsche – auch wenn du hier geboren bist. Einbürgern ginge frühestens nach 10 Jahren, und nur, wenn ein Amt es will. Ein Recht darauf hättest du nicht mehr.", "quote": ["zu dem Rechtszustand zurückkehren, wie er bis 1990 bestanden hat, also dem Erwerb der deutschen Staatsangehörigkeit durch Geburt als Kind zumindest eines deutschen Elternteils sowie als Ermessensentscheidung im Interesse des Gemeinwesens.", "Den Erwerb der deutschen Staatsangehörigkeit durch Geburt im Inland für Kinder ausländischer Eltern werden wir ebenso wie den Einbürgerungsanspruch wegen längeren Aufenthalts im Inland wieder abschaffen."], "marks": ["zu dem Rechtszustand zurückkehren, wie er bis 1990 bestanden hat", "wieder abschaffen"], "pdfpage": 111, "page": [110]}, {"cat": "migration", "icon": "umbrella", "title": "Asyl soll kein Grundrecht mehr sein.", "simple": "Heute steht im Grundgesetz: Wer verfolgt wird, hat ein Recht auf Asyl in Deutschland. Die AfD will dieses persönliche Recht abschaffen und durch eine Regel ersetzen, die man leichter ändern kann. Außerdem sollen Menschen ihren Asylantrag außerhalb Deutschlands stellen.", "you": "Kinder, die mit ihren Familien vor Krieg oder Verfolgung fliehen – so wie vielleicht jemand in deiner Klasse –, hätten keinen im Grundgesetz garantierten Anspruch mehr auf Schutz.", "quote": ["Umwandlung des individuellen Asylrechts hin zu einer institutionellen Garantie oder einer einfachgesetzlichen Regelung", "Wir werden uns dafür einsetzen, dass Asylverfahren und Anträge auf subsidiären Schutz zukünftig außerhalb Deutschlands gestellt und bearbeitet werden"], "note": "Das Asylrecht steht seit 1949 im Grundgesetz. Es ist eine Lehre aus der Nazi-Zeit, als viele Menschen aus Deutschland fliehen mussten und von anderen Ländern abgewiesen wurden.", "marks": ["Umwandlung des individuellen Asylrechts", "außerhalb Deutschlands"], "pdfpage": 104, "page": [103]}, {"cat": "migration", "icon": "boat", "title": "Kein Geld mehr für Rettungsschiffe im Mittelmeer.", "simple": "Viele Menschen versuchen, in kleinen Booten über das Mittelmeer nach Europa zu kommen. Freiwillige retten mit Schiffen Menschen, die sonst ertrinken würden. Die AfD will die staatliche Förderung dafür sofort stoppen. Gerettete sollen nach Nordafrika gebracht werden.", "you": "Für dich ändert sich direkt wenig. Es geht um die Frage, ob Deutschland mithilft, Menschen vor dem Ertrinken zu retten.", "quote": ["Wir werden die Förderung für die sogenannte zivile Seenotrettung im Mittelmeer sofort einstellen und mit den Maghreb-Staaten Abkommen abschließen, welche die Verbringung von geretteten Migranten in die betreffenden Staaten sicherstellen"], "note": "Laut der UN-Organisation für Migration (IOM) sind seit 2014 mehr als 30.000 Menschen im Mittelmeer gestorben oder verschwunden.", "marks": ["sofort einstellen", "Verbringung von geretteten Migranten"], "pdfpage": 105, "page": [104]}, {"cat": "migration", "icon": "helmet", "title": "Mitten in der Ausbildung abgeschoben werden – das soll wieder möglich sein.", "simple": "Heute gilt: Wer als Geflüchtete oder Geflüchteter kein Asyl bekommt, aber eine Ausbildung macht oder fest arbeitet, darf oft bleiben. Die AfD will diese Regeln abschaffen. Menschen im Asylverfahren sollen außerdem keine normale Arbeit mehr annehmen dürfen – nur Pflicht-Arbeit für die Allgemeinheit.", "you": "Ein älterer Mitschüler, der gerade Bäcker oder Pfleger lernt, könnte mitten in der Ausbildung abgeschoben werden. Dem Betrieb fehlt dann ein Azubi.", "quote": ["Abschaffung aller Bleiberechtsregelungen für ausreisepflichtige Personen, insbesondere auch der Ausbildungs- und Beschäftigungsduldung und des Chancenaufenthaltsrechts", "Keine Arbeitserlaubnis außerhalb verpflichtender gemeinnütziger Arbeitsgelegenheiten mehr für Asylantragsteller und abgelehnte Asylbewerber"], "marks": ["Ausbildungs- und Beschäftigungsduldung", "Keine Arbeitserlaubnis"], "pdfpage": 105, "page": [104, 107]}, {"cat": "geld", "icon": "wallet", "title": "Ohne deutschen Pass: Hilfe vom Staat erst nach 10 Jahren Arbeit.", "simple": "Bürgergeld ist Geld vom Staat für Menschen, die keine Arbeit haben und kein Geld mehr. Wer keinen deutschen Pass hat, soll es nur bekommen, wenn er vorher 10 Jahre lang gearbeitet hat – und dann höchstens ein Jahr lang.", "you": "Stell dir vor, deine Mutter hat keinen deutschen Pass, arbeitet 6 Jahre hier, zahlt Steuern – und verliert dann den Job. Ist das Arbeitslosengeld aufgebraucht, gäbe es für eure Familie kein Bürgergeld.", "quote": ["eine sozialversicherungspflichtige Erwerbstätigkeit ohne „aufstockende“ Sozialleistungen von mindestens zehn Jahren in Deutschland zur Voraussetzung für den Bürgergeld-Bezug ausländischer Staatsangehöriger machen und ihren Bürgergeld-Bezug auf ein Jahr begrenzen"], "marks": ["mindestens zehn Jahren", "auf ein Jahr begrenzen"], "pdfpage": 26, "page": [25]}, {"cat": "geld", "icon": "clipboard", "title": "Wer länger arbeitslos ist, soll Pflicht-Arbeit machen.", "simple": "Wer arbeiten könnte, aber nach 6 Monaten immer noch Bürgergeld bekommt, soll „gemeinnützige Arbeit“ machen müssen – also Arbeit für die Allgemeinheit, die man sich nicht aussucht.", "you": "Findet ein Elternteil von dir nach einer Kündigung ein halbes Jahr lang keinen neuen Job, müsste er oder sie Arbeit machen, die das Amt vorgibt – statt sich weiter in Ruhe einen passenden Job zu suchen.", "quote": ["erwerbsfähige Bürgergeldempfänger, die nach 6 Monaten noch immer im Leistungsbezug sind, zu gemeinnütziger Arbeit heranziehen"], "marks": ["zu gemeinnütziger Arbeit heranziehen"], "pdfpage": 26, "page": [25]}, {"cat": "geld", "icon": "banknote", "title": "Zurück zu einer eigenen deutschen Währung, z. B. der D-Mark.", "simple": "Die AfD will wieder eigenes deutsches Geld einführen – statt nur den Euro. Sie schreibt selbst, dass der Wechsel Belastungen bringen würde.", "you": "Dein Erspartes, die Preise im Supermarkt, der Urlaub im Ausland: alles müsste umgestellt werden. Wie viel das neue Geld wert wäre, weiß vorher niemand.", "quote": ["Der AfD ist bewusst, dass die Wiedereinführung einer stabilen nationalen Währung nicht ohne Umstellungsbelastungen erfolgen kann.", "Deshalb muss Deutschland diese „Transferunion“ aufkündigen und den Irrweg der Dauerrettung durch Wiedereinführung einer nationalen Währung beenden, ggf. unter paralleler Beibehaltung des Euro oder einer flexiblen ECU-ähnlichen Verrechnungseinheit."], "marks": ["nicht ohne Umstellungsbelastungen", "Wiedereinführung einer nationalen Währung beenden"], "pdfpage": 63, "page": [62]}, {"cat": "geld", "icon": "gem", "title": "Wer sehr viel erbt, soll keine Steuer mehr zahlen.", "simple": "Wenn jemand stirbt und sehr viel Geld, Häuser oder Firmen vererbt, zahlen die Erben heute Steuern. Kinder zahlen aber erst, wenn sie von einem Elternteil mehr als 400.000 € erben. Die AfD will diese Steuer ganz abschaffen – und auch die Steuer auf große Vermögen.", "you": "Die meisten Familien zahlen nie Erbschaftsteuer. Die Abschaffung hilft also vor allem sehr reichen Familien. Den Bundesländern würden Milliarden fehlen – und die bezahlen zum Beispiel deine Schule.", "quote": ["Die AfD will die derzeit zur Erhebung ausgesetzte Vermögensteuer sowie die Erbschaftssteuer abschaffen."], "marks": ["Erbschaftssteuer abschaffen"], "pdfpage": 61, "page": [60]}, {"cat": "geld", "icon": "key", "title": "Die Mietpreisbremse soll weg.", "simple": "In vielen Städten sind Wohnungen sehr teuer. Die Mietpreisbremse sorgt dafür, dass Vermieter bei einer neuen Vermietung nicht beliebig viel verlangen dürfen. Die AfD lehnt sie ab. Statt neue Sozialwohnungen zu bauen, will sie lieber mehr Wohngeld zahlen.", "you": "Muss deine Familie umziehen oder suchst du später deine erste eigene Wohnung, könnte die Miete höher sein – weil es in teuren Städten keine Grenze mehr gibt.", "quote": ["Der bisherige soziale Wohnungsbau ist gescheitert, er kann nur einen Bruchteil der Berechtigten erreichen.", "Die AfD steht für ein ausgewogenes Mietrecht und lehnt staatliche Überregulierungen sowie Investitionshemmnisse wie die Mietpreisbremse oder den Mietendeckel ab."], "marks": ["soziale Wohnungsbau ist gescheitert", "Mietpreisbremse"], "pdfpage": 38, "page": [37, 38]}, {"cat": "geld", "icon": "coins", "title": "100 Euro im Monat fürs Sparen – aber nur für deutsche Babys.", "simple": "Die AfD will für jedes neugeborene Kind ein Sparkonto für die Rente anlegen. Der Staat zahlt bis zum 18. Geburtstag jeden Monat 100 Euro ein. Das gilt aber nur für Kinder mit deutschem Pass. An das Geld kommt man erst mit 65.", "you": "Für dich gilt das nicht mehr – nur für Neugeborene. Aber: Zwei Babys, die am selben Tag im selben Krankenhaus geboren werden, würden unterschiedlich behandelt. Eins bekommt über 21.000 Euro angespart, das andere nichts – nur wegen des Passes.", "quote": ["Für jedes neugeborene Kind mit deutscher Staatsangehörigkeit und dauerhaftem Aufenthalt in Deutschland wird ein individuelles Altersvorsorge-Depot eingerichtet. Bis zum vollendeten 18. Lebensjahr sollen monatlich 100 Euro aus Steuermitteln in einen ETF-Sparplan oder Aktienfonds-Sparplan eingezahlt werden.", "Die Auszahlung erfolgt ab dem 65. Lebensjahr über einen Auszahlplan, wobei bis dahin eine Verwendung des Kapitals ausgeschlossen ist."], "marks": ["mit deutscher Staatsangehörigkeit", "monatlich 100 Euro"], "pdfpage": 20, "page": [19]}, {"cat": "klima", "icon": "thermo", "title": "Die AfD bezweifelt, dass Menschen den Klimawandel verursachen.", "simple": "Fast alle Klimaforscherinnen und Klimaforscher der Welt sagen: Der Mensch macht die Erde wärmer – vor allem durch Kohle, Öl und Gas. Die AfD sagt, das sei „ungeklärt“. Sie will aus dem Pariser Klimaabkommen aussteigen. Das ist das Versprechen fast aller Länder, die Erderwärmung zu bremsen.", "you": "Hitzesommer, Dürre und Überschwemmungen werden vor allem deine Generation treffen. Die AfD lehnt aber jede Politik ab, die mit Klimaschutz begründet wird. Deutschland würde also nichts mehr dagegen tun.", "quote": ["Die Frage nach dem Anteil des Menschen an diesem ist wissenschaftlich ungeklärt.", "Die AfD lehnt daher jede Politik und jede Steuer ab, die sich auf angeblichen Klimaschutz beruft, denn das Klima kann der Mensch nicht schützen. Wir wollen zudem aus dem Pariser Klimaabkommen aussteigen."], "note": "Faktencheck: Der Weltklimarat (IPCC) schreibt 2021, es sei „eindeutig“, dass der Mensch Atmosphäre, Ozeane und Land erwärmt hat.", "marks": ["wissenschaftlich ungeklärt", "das Klima kann der Mensch nicht schützen", "aus dem Pariser Klimaabkommen aussteigen"], "pdfpage": 78, "page": [77, 79]}, {"cat": "klima", "icon": "factory", "title": "Mehr Kohle, wieder Atomkraft, wieder Gas aus Russland.", "simple": "Kohlekraftwerke sollen weiterlaufen, es sollen sogar mehr werden. Alte Atomkraftwerke sollen wieder angeschaltet werden. Die Gasleitung Nord Stream aus Russland soll wieder benutzt werden. Neue Windräder und Solarfelder auf Feldern und in Wäldern sollen sofort gestoppt werden.", "you": "Mehr Kohle bedeutet mehr CO₂ und schmutzigere Luft. Und Deutschland würde wieder abhängig von Gas aus Russland – dem Land, das die Ukraine angegriffen hat.", "quote": ["Die verbliebene und noch intakte Leitung von Nord Stream 2 (Strang B) soll so schnell wie möglich in Betrieb genommen werden.", "Den geplanten Ausstieg aus der Braunkohleverstromung wird es mit der AfD nicht geben. Neben dem kurzfristig notwendigen Ausbau von Kohlekraftwerken planen wir den Wiedereinstieg in die Kernenergie.", "Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen sofort beenden."], "marks": ["Nord Stream 2", "Ausbau von Kohlekraftwerken", "Wiedereinstieg in die Kernenergie", "sofort beenden"], "pdfpage": 40, "page": [39, 41]}, {"cat": "klima", "icon": "wind", "title": "Keine neuen Windräder mehr.", "simple": "Windräder und Solaranlagen machen Strom ohne Abgase, die das Klima aufheizen. Die AfD will keine neuen Windräder mehr bauen. Sie schreibt, Windkraft schade Tieren mehr als jede andere Energie. Auch Solaranlagen auf Feldern lehnt sie ab.", "you": "Der Strom käme dann mehr aus Kohle und Gas. Das heizt das Klima weiter auf – mit Folgen, die du in deinem Leben noch spüren wirst: mehr Hitze, Dürre und Unwetter.", "quote": ["Keine andere Energieform fordert einen solch hohen Blutzoll in der Tierwelt wie die Windkraftindustrie.", "Deshalb lehnen wir den weiteren Ausbau der Windenergie ab."], "note": "Laut Naturschutzbund NABU sterben in Deutschland an Glasscheiben geschätzt bis zu 100 Millionen Vögel pro Jahr – an Windrädern sind es nach Schätzungen rund 100.000.", "marks": ["Blutzoll", "lehnen wir den weiteren Ausbau der Windenergie ab"], "pdfpage": 81, "page": [80]}, {"cat": "welt", "icon": "unlock", "title": "Die Strafen gegen Russland sollen sofort aufhören.", "simple": "Weil Russland 2022 die Ukraine überfallen hat, haben Deutschland und die EU Russland bestraft – zum Beispiel mit Handelsverboten. Das nennt man Sanktionen. Die AfD will sie sofort aufheben, damit wieder billiges Gas aus Russland kommt.", "you": "Für Russland hätte der Angriffskrieg dann weniger Folgen. Deutschland würde dabei gegen die gemeinsame Linie seiner Partner in Europa handeln.", "quote": ["Zur Wiederherstellung des ungestörten Handels mit Russland gehören die sofortige Aufhebung der Wirtschaftssanktionen gegen Russland sowie die Instandsetzung der Nord Stream-Leitungen."], "marks": ["sofortige Aufhebung der Wirtschaftssanktionen gegen Russland"], "pdfpage": 93, "page": [92]}, {"cat": "welt", "icon": "stars", "title": "Die EU, wie wir sie kennen, soll es nicht mehr geben.", "simple": "Die AfD will die Europäische Union durch einen neuen, viel lockereren „Bund europäischer Nationen“ ersetzen. Zusammenarbeiten soll man nur noch bei vier Dingen: Handel, Außengrenzen, Verteidigung und Kultur. Alles andere entscheidet jedes Land wieder allein.", "you": "Heute regelt die EU zum Beispiel das Austauschprogramm Erasmus für Schüler und Studierende, dass Handy-Roaming im EU-Urlaub nichts extra kostet und viele Regeln zum Verbraucherschutz. Diese Dinge gehören nicht zu den vier Bereichen der AfD.", "quote": ["Daher streben wir einen „Bund europäischer Nationen“ an, eine neu zu gründende europäische Wirtschafts- und Interessengemeinschaft, in der die Souveränität der Mitgliedstaaten gewahrt ist und nur dort zusammengearbeitet wird, wo echte gemeinsame Interessen bestehen. Alle anderen Bereiche gehen zurück in die Zuständigkeit der Nationalstaaten."], "marks": ["„Bund europäischer Nationen“", "Alle anderen Bereiche gehen zurück in die Zuständigkeit der Nationalstaaten."], "pdfpage": 141, "page": [140]}, {"cat": "demokratie", "icon": "eye", "title": "Den Verfassungsschutz umbauen – der die AfD selbst beobachtet.", "simple": "Der Verfassungsschutz ist eine Behörde. Sie passt auf, dass niemand unsere Demokratie abschaffen will – zum Beispiel Extremisten. Die AfD behauptet, er schütze nur noch die Regierung, und will ihn grundsätzlich umbauen.", "you": "Kann eine Partei die Behörde umbauen, die sie selbst beobachtet, wird es schwerer, Gefahren für die Demokratie früh zu erkennen. Das betrifft alle – auch dich.", "quote": ["Der behördlich organisierte Verfassungsschutz ist zum Regierungsschutz degeneriert und wird in seiner jetzigen Form seinen ursprünglichen Aufgaben nicht mehr gerecht. Er ist grundsätzlich zu reformieren."], "note": "Der Verfassungsschutz beobachtet die AfD als rechtsextremistischen Verdachtsfall. Das Oberverwaltungsgericht Münster hat das im Mai 2024 bestätigt.", "marks": ["zum Regierungsschutz degeneriert", "grundsätzlich zu reformieren"], "pdfpage": 139, "page": [138]}, {"cat": "demokratie", "icon": "ballot", "title": "Volksabstimmungen wie in der Schweiz.", "simple": "Heute entscheidet über Bundesgesetze der Bundestag. Die AfD will, dass alle Wahlberechtigten direkt über Gesetze abstimmen können – wie in der Schweiz. Ohne Volksabstimmung soll auch das Grundgesetz nicht mehr geändert werden dürfen.", "you": "Ab 18 könntest du öfter selbst über Gesetze abstimmen. Als „Lehre“ nennt die AfD dabei ausdrücklich den Brexit – eine Volksabstimmung, nach der Großbritannien die EU verlassen hat.", "quote": ["Wir fordern Volksentscheide nach Schweizer Vorbild auch für Deutschland.", "Das ist die Lehre aus der Wiedervereinigung, aus der Ablehnung des „EU-Verfassungsvertrags“ durch das französische und das niederländische Volk und der Entscheidung der Bürger des Vereinigten Königreichs, aus der Europäischen Union auszutreten.", "Ohne Zustimmung des Volkes darf das Grundgesetz nicht geändert und kein bedeutsamer völkerrechtlicher Vertrag geschlossen werden."], "marks": ["nach Schweizer Vorbild", "aus der Europäischen Union auszutreten"], "pdfpage": 131, "page": [130]}, {"cat": "schule", "icon": "scales", "title": "Schon 12-Jährige sollen vor Gericht bestraft werden können.", "simple": "Heute kann man in Deutschland erst ab 14 Jahren für eine Straftat bestraft werden. Die AfD will das auf 12 Jahre senken. Und wer 18 ist, soll sofort wie ein Erwachsener behandelt werden.", "you": "Wenn du 12 bist, geht es hier genau um dich: Du könntest vor ein Jugendgericht kommen. Heute gibt es in diesem Alter stattdessen Hilfe vom Jugendamt.", "quote": ["Herabsetzung der Strafmündigkeit auf 12 Jahre", "Anwendbarkeit des Jugendstrafrechts nur noch auf Jugendliche bis zur Vollendung des 18. Lebensjahrs"], "marks": ["Herabsetzung der Strafmündigkeit auf 12 Jahre", "nur noch auf Jugendliche bis zur Vollendung des 18. Lebensjahrs"], "pdfpage": 119, "page": [118]}, {"cat": "schule", "icon": "shield", "title": "Die Wehrpflicht soll zurückkommen.", "simple": "Bis 2011 mussten junge Männer in Deutschland zur Bundeswehr – oder einen Ersatzdienst machen, zum Beispiel im Krankenhaus. Die AfD will diese Pflicht wieder einführen.", "you": "Bist du ein Junge, müsstest du nach der Schule wahrscheinlich Wehrdienst oder Ersatzdienst leisten. Nach dem alten Gesetz waren nur Männer betroffen.", "quote": ["Daher wollen wir die Wehrpflicht wieder einsetzen. Diese beinhaltet gemäß aktueller Gesetzeslage auch den Ersatzdienst."], "marks": ["Wehrpflicht wieder einsetzen"], "pdfpage": 89, "page": [88]}, {"cat": "schule", "icon": "access", "title": "Kinder mit Behinderung sollen wieder eher auf eigene Schulen.", "simple": "Heute lernen viele Kinder mit und ohne Behinderung zusammen in einer Klasse. Das heißt Inklusion. Die AfD will, dass Kinder, die besondere Förderung brauchen, normalerweise wieder auf eine Förderschule gehen.", "you": "Ein Kind aus deiner Klasse, das zum Beispiel im Rollstuhl sitzt oder Lernschwierigkeiten hat, würde dann wahrscheinlich auf eine andere Schule gehen – getrennt von dir.", "quote": ["darf aber Schüler und Lehrer nicht überfordern und die Mitschüler nicht am Lernfortschritt hindern.", "Die Förderschule sollte wieder zum Regelfall für Schüler mit sonderpädagogischem Förderbedarf werden."], "marks": ["wieder zum Regelfall"], "pdfpage": 160, "page": [159, 160]}, {"cat": "schule", "icon": "paragraph", "title": "Keine extra Kinderrechte im Grundgesetz.", "simple": "Viele wollen die Rechte von Kindern extra ins Grundgesetz schreiben, das wichtigste Gesetz in Deutschland. Die AfD ist dagegen. Sie findet sogar: Wenn Kinder in der Schule über ihre Rechte aufgeklärt werden, werden sie gegen ihre Eltern „ausgespielt“.", "you": "Es geht um deine Rechte, zum Beispiel, gehört zu werden, wenn etwas über dich entschieden wird. Die AfD möchte stattdessen, dass die Rechte deiner Eltern Vorrang haben.", "quote": ["Durch Trans-Gender-Hype, Frühsexualisierung und ein als Kinderrechte-Aufklärung getarntes Ausspielen der Jugendlichen und Kinder gegen ihre Eltern wird der Zusammenhalt in den Familien gefährdet.", "Kinderrechte sollen nicht ins Grundgesetz aufgenommen werden, da Kinder bereits Träger aller Grundrechte sind. Letztlich stellen „Kinderrechte“ auch Durchgriffsrechte des Staates gegen die Erziehungsrechte der Eltern dar."], "marks": ["Ausspielen der Jugendlichen und Kinder gegen ihre Eltern", "nicht ins Grundgesetz aufgenommen"], "pdfpage": 146, "page": [145, 146]}, {"cat": "frauen", "icon": "stairs", "title": "Frauenquote und Gleichstellungsgesetze sollen weg.", "simple": "Damit Frauen im Beruf die gleichen Chancen haben, gibt es Regeln – zum Beispiel, dass in den Chefetagen großer Firmen auch Frauen sitzen müssen. Die AfD nennt solche Quoten „willkürlich“ und will die Gesetze dafür aufheben. An Hochschulen sollen außerdem die Gleichstellungsbeauftragten abgeschafft werden: Das sind die Ansprechpersonen, wenn jemand wegen des Geschlechts benachteiligt wird.", "you": "Wirst du später im Studium oder im Job als Frau unfair behandelt, gäbe es weniger Regeln, die dich schützen – und weniger Menschen, deren Aufgabe es ist, dir zu helfen.", "quote": ["Jedoch kann es in einem freiheitlichen Rechtsstaat niemals legitimes Ziel staatlichen Handelns sein, in willkürlich abgegrenzten gesellschaftlichen Teilbereichen eine ebenso willkürlich festgesetzte „Geschlechterquote“ zu erzwingen.", "Gesetze, die solches vorschreiben, sind verfassungswidrig und abzulehnen. Die AfD wird sich im Deutschen Bundestag für ihre Aufhebung einsetzen.", "Gleichstellungsbeauftragte sind abzuschaffen."], "note": "Im Grundgesetz (Artikel 3) steht: „Der Staat fördert die tatsächliche Durchsetzung der Gleichberechtigung von Frauen und Männern und wirkt auf die Beseitigung bestehender Nachteile hin.“", "marks": ["Geschlechterquote", "für ihre Aufhebung einsetzen", "Gleichstellungsbeauftragte sind abzuschaffen"], "pdfpage": 134, "page": [133, 163]}, {"cat": "frauen", "icon": "home", "title": "Geld fürs Zuhausebleiben – statt mehr Kita-Plätze.", "simple": "Die AfD will Eltern ein „Betreuungsgehalt“ zahlen, wenn sie ihr Kind bis zum 3. Geburtstag selbst zu Hause betreuen. Ihr Ziel: Eine Familie soll von einem einzigen Gehalt leben können. Die AfD schreibt selbst, dass dann weniger Kita-Plätze gebraucht werden.", "you": "Das klingt erst mal nach mehr Geld. Aber in Deutschland bleiben meistens die Mütter zu Hause. Wer jahrelang nicht im Beruf ist, verdient danach oft weniger und bekommt später weniger Rente.", "quote": ["Familien sollten idealerweise von einem Gehalt leben können und nicht auf eine Doppelberufstätigkeit angewiesen sein.", "Das Betreuungsgehalt für Eltern bzw. Großeltern soll etwa dem durchschnittlichen Nettolohn vor Geburt des ersten Kindes entsprechen.", "Der bestehende Fachkräftemangel kann vor allem durch das von uns geforderte Betreuungsgehalt reduziert werden, das die Nachfrage nach Kita-Plätzen deutlich senken wird."], "marks": ["von einem Gehalt leben", "nicht auf eine Doppelberufstätigkeit angewiesen", "Nachfrage nach Kita-Plätzen deutlich senken"], "pdfpage": 148, "page": [147, 148, 152]}, {"cat": "frauen", "icon": "speech", "title": "Gendern soll in Ämtern verboten werden.", "simple": "Gendern heißt: so schreiben oder sprechen, dass ausdrücklich alle gemeint sind – zum Beispiel mit Sternchen wie bei „Lehrer*innen“. Die AfD nennt das „ideologische Verrenkungen“. In Behörden und anderen öffentlichen Einrichtungen soll es verboten werden.", "you": "Arbeitest du später bei einer Stadt oder einer anderen staatlichen Stelle, dürftest du in offiziellen Texten nicht gendern – auch wenn du es willst.", "quote": ["Ideologische Verrenkungen wie die angeblich gendergerechte Sprache haben dagegen in Deutschland nichts verloren; ihr Gebrauch soll in öffentlichen Einrichtungen und staatlichen Stellen zur Wahrung einer ideologiefreien Verständigung untersagt werden."], "marks": ["Ideologische Verrenkungen", "untersagt werden"], "pdfpage": 173, "page": [172]}, {"cat": "frauen", "icon": "stetho", "title": "Schwangere sollen bei der Beratung Ultraschallbilder gezeigt bekommen.", "simple": "Wer schwanger ist und überlegt, das Kind nicht zu bekommen, muss vorher zu einer Pflicht-Beratung. Die AfD will, dass dort Ultraschallbilder des Kindes gezeigt werden. Die Beratung soll dem „Schutz des ungeborenen Lebens“ dienen.", "you": "Solltest du später einmal ungewollt schwanger werden, würde dich die Pflicht-Beratung stärker in Richtung „Kind bekommen“ lenken – statt dich neutral zu unterstützen.", "quote": ["Während der Schwangerschaftskonfliktberatung sollen den Müttern Ultraschallaufnahmen des Kindes gezeigt werden, damit sie sich über den Entwicklungsstand des Kindes im Klaren sind.", "Wir lehnen alle Bestrebungen ab, Abtreibungen zu einem Menschenrecht zu erklären."], "marks": ["Ultraschallaufnahmen des Kindes gezeigt", "Abtreibungen zu einem Menschenrecht zu erklären"], "pdfpage": 151, "page": [150]}, {"cat": "queer", "icon": "users", "title": "Familie heißt für die AfD: Vater, Mutter, Kinder.", "simple": "Im Programm steht: Die Familie besteht aus Vater, Mutter und Kindern. Familien mit zwei Mamas oder zwei Papas kommen in dieser Beschreibung nicht vor. Die AfD will außerdem, dass Kinder in der Schule etwas über Ehe und Familienzusammenhalt lernen.", "you": "Hast du zwei Mütter oder zwei Väter, ist deine Familie in diesem Bild nicht gemeint.", "quote": ["Die Familie, bestehend aus Vater, Mutter und Kindern, ist die Keimzelle der Gesellschaft."], "marks": ["Vater, Mutter und Kindern"], "pdfpage": 145, "page": [144]}, {"cat": "queer", "icon": "door", "title": "Weniger Schutz vor Diskriminierung.", "simple": "In Deutschland gibt es ein Gesetz gegen Benachteiligung, das AGG. Es verbietet zum Beispiel, dass dir jemand eine Wohnung oder einen Job verweigert, weil du schwul oder lesbisch bist – oder eine Frau, Schwarz oder behindert. Die AfD lehnt solche „Antidiskriminierungsgesetze“ ab. Jeder soll frei entscheiden dürfen, mit wem er Verträge macht.", "you": "Will dir später ein Vermieter keine Wohnung geben, weil du schwul oder lesbisch bist, könntest du dich ohne solche Gesetze kaum dagegen wehren.", "quote": ["Deshalb lehnen wir sog. „Antidiskriminierungsgesetze“ ab. Zentraler Grundwert einer freiheitlichen Zivilrechtsordnung ist die Vertragsabschlussfreiheit, also die Freiheit jedes Einzelnen, selbst darüber zu entscheiden, ob er mit anderen Bürgern in rechtliche Beziehungen treten will oder nicht."], "note": "Die Wörter „homosexuell“, „schwul“ oder „lesbisch“ kommen im ganzen Wahlprogramm kein einziges Mal vor. Was die AfD für queere Menschen plant, steckt in anderen Forderungen – wie dieser.", "marks": ["Antidiskriminierungsgesetze", "ob er mit anderen Bürgern in rechtliche Beziehungen treten will oder nicht"], "pdfpage": 134, "page": [133]}, {"cat": "queer", "icon": "book", "title": "Lernen, dass es verschiedene Arten zu lieben gibt? Für die AfD „Indoktrination“.", "simple": "In vielen Schulen lernt man: Manche Jungen lieben Jungen, manche Mädchen lieben Mädchen – und das ist okay. Fachleute nennen das „Sexualpädagogik der Vielfalt“. Die AfD schreibt, sie würde Kinder „verunsichern“ und in ihrer Entwicklung stören. Staatliches Geld für das, was sie „Frühsexualisierung“ und „Genderideologie“ nennt, soll gestrichen werden.", "you": "Bist du schwul, lesbisch oder dir noch unsicher, würdest du in der Schule wahrscheinlich weniger darüber hören – und seltener erfahren, dass das ganz normal ist.", "quote": ["Es darf keine Indoktrination von Kindern und Jugendlichen durch Trans-Kult, Frühsexualisierung und Genderideologie geben. Jede staatliche Förderung dafür muss eingestellt werden.", "Die „Sexualpädagogik der Vielfalt“ versucht, Kinder in Bezug auf ihre sexuelle Identität zu verunsichern und Geschlechterrollen aufzulösen. Sie werden dadurch massiv in ihrer Entwicklung gestört."], "marks": ["Jede staatliche Förderung dafür muss eingestellt werden", "zu verunsichern", "massiv in ihrer Entwicklung gestört"], "pdfpage": 152, "page": [151, 152]}, {"cat": "queer", "icon": "file", "title": "Das Selbstbestimmungsgesetz soll komplett weg.", "simple": "Seit November 2024 können trans, inter und nicht-binäre Menschen ihren Vornamen und ihr Geschlecht im Ausweis beim Standesamt ändern lassen – ohne Gericht und ohne Gutachten. Die AfD will dieses Gesetz „vollumfänglich“ zurücknehmen. Für sie gibt es nur zwei Geschlechter.", "you": "Bist du trans oder nicht-binär, wäre der einfache Weg zum richtigen Namen im Ausweis wieder weg. Was stattdessen gelten soll, sagt die AfD nicht. Vor dem neuen Gesetz brauchte man dafür ein Gerichtsverfahren und zwei Gutachten.", "quote": ["Das Selbstbestimmungsgesetz, welches am 01. November 2024 das Transsexuellengesetz von 1980 abgelöst hat, ist vollumfänglich zurückzunehmen.", "Die Realität der Zweigeschlechtlichkeit muss wieder anerkannt werden, auch wenn das Geschlecht bei einer verschwindend geringen Anzahl von Menschen nicht eindeutig zugeordnet werden kann."], "marks": ["vollumfänglich zurückzunehmen", "Zweigeschlechtlichkeit"], "pdfpage": 152, "page": [151]}, {"cat": "queer", "icon": "pill", "title": "Trans-Jugendliche sollen bis 18 keine Behandlung bekommen.", "simple": "Manche Jugendliche spüren: Ich bin nicht das Geschlecht, das bei meiner Geburt eingetragen wurde. Man sagt dann, sie sind trans. Die AfD will Medikamente, die die Pubertät pausieren, verbieten. Behandlungen soll es erst ab 18 geben. Sie spricht von einem „Trans-Kult“.", "you": "Bist du trans, müsstest du bis 18 warten – auch wenn deine Ärztinnen, Ärzte und Eltern eine Behandlung für richtig halten.", "quote": ["Deshalb werden wir Pubertätsblocker und nicht medizinisch indizierte Eingriffe zur Änderung des Geschlechts verbieten.", "Kinder und Jugendliche werden durch einen Trans-Kult in Kita, Schule, Medien, im Internet und durch Gleichaltrige manipuliert.", "Die Behandlung hinsichtlich einer Geschlechtsumwandlung darf nur unter strenger ärztlicher Betreuung und erst ab Volljährigkeit stattfinden."], "marks": ["Pubertätsblocker", "verbieten", "Trans-Kult", "erst ab Volljährigkeit"], "pdfpage": 31, "page": [30, 150, 151]}, {"cat": "religion", "icon": "school", "title": "Kein Kopftuch mehr in der Schule.", "simple": "Die AfD will verbieten, in Schulen und anderen öffentlichen Gebäuden ein Kopftuch zu tragen. Burka und Niqab (Gesichtsschleier) sollen überall in der Öffentlichkeit verboten werden.", "you": "Trägst du als Muslimin ein Kopftuch, dürftest du das in der Schule nicht mehr. Das Programm unterscheidet nicht zwischen Lehrerinnen und Schülerinnen.", "quote": ["Wir fordern ein Kopftuchverbot in öffentlichen Einrichtungen und insbesondere in Schulen nach dem Vorbild anderer europäischer Länder."], "marks": ["Kopftuchverbot", "insbesondere in Schulen"], "pdfpage": 126, "page": [125]}, {"cat": "religion", "icon": "dome", "title": "Keine Minarette, kein Gebetsruf.", "simple": "Ein Minarett ist der Turm einer Moschee. Der Muezzinruf ist der Gebetsruf – so ähnlich wie bei Kirchen die Glocken. Die AfD will beides verbieten. Ihre Überschrift dazu: Sie will sich der „weiteren Ausbreitung des Islam“ entgegenstellen.", "you": "Bist du Muslim oder Muslima, würden für deine Religion strengere Regeln gelten als für Christen. Im Grundgesetz steht aber: Jede Religion darf frei ausgeübt werden.", "quote": ["Einer weiteren Ausbreitung des Islam treten wir entgegen", "Der Bau von Minaretten und der Muezzinruf sind zu untersagen."], "marks": ["Ausbreitung des Islam", "Minaretten", "Muezzinruf", "zu untersagen"], "pdfpage": 6, "page": [5, 124]}, {"cat": "religion", "icon": "board", "title": "Kein Islamunterricht in der Schule.", "simple": "In vielen Schulen gibt es Religionsunterricht: evangelisch, katholisch – und an manchen Schulen auch islamisch. Die AfD lehnt Islamunterricht ab. Muslimische Kinder sollen außerdem keine Ausnahmen bekommen, zum Beispiel beim Schwimmunterricht.", "you": "Christliche Kinder hätten weiter ihren Religionsunterricht – muslimische Kinder nicht.", "quote": ["Muslimischen Schülern dürfen keine Sonderrechte aufgrund ihres Glaubens wie z. B. die Befreiung vom Schwimm- und Sportunterricht gewährt werden.", "Den Islamunterricht lehnt die AfD ab."], "marks": ["keine Sonderrechte", "Den Islamunterricht lehnt die AfD ab"], "pdfpage": 163, "page": [162]}, {"cat": "gesundheit", "icon": "syringe", "title": "Die Masern-Impfpflicht für Kinder soll weg.", "simple": "Seit 2020 müssen Kinder gegen Masern geimpft sein, bevor sie in die Kita oder Schule gehen. Die AfD will diese Pflicht streichen. Sie ist gegen jede Impfpflicht.", "you": "Masern sind sehr ansteckend. Sind weniger Kinder geimpft, können sich Masern in deiner Klasse leichter ausbreiten – gefährlich vor allem für Babys und kranke Kinder, die selbst noch nicht geimpft werden können.", "quote": ["Daher setzen wir uns gegen jede Form von Impfpflicht oder Impfnötigung ein.", "Die faktische Masern-Impfpflicht für Kinder und Lehrpersonal wollen wir daher streichen."], "note": "Masern gehören zu den ansteckendsten Krankheiten überhaupt. Sie können zu schweren Folgen wie Lungen- oder Gehirnentzündung führen.", "marks": ["gegen jede Form von Impfpflicht", "Masern-Impfpflicht für Kinder"], "pdfpage": 33, "page": [32]}, {"cat": "gesundheit", "icon": "leaf", "title": "Kiffen soll für Erwachsene wieder verboten werden.", "simple": "Seit April 2024 dürfen Erwachsene in Deutschland Cannabis besitzen und in kleinen Mengen selbst anbauen. Für Jugendliche unter 18 bleibt es verboten. Die AfD will die Freigabe sofort zurücknehmen – nur als Medizin soll es erlaubt bleiben.", "you": "Für dich ändert sich erst mal nichts, denn unter 18 ist Cannabis sowieso verboten. Erwachsene, die kiffen, könnten sich aber wieder strafbar machen.", "quote": ["Die Freigabe des Cannabiskonsums außerhalb bestimmter medizinischer Indikationen halten wir für einen Fehler, der umgehend korrigiert werden muss."], "marks": ["Fehler, der umgehend korrigiert werden muss"], "pdfpage": 32, "page": [31]}, {"cat": "gesundheit", "icon": "globe", "title": "Notfalls raus aus der Weltgesundheitsorganisation.", "simple": "Die WHO ist die Gesundheits-Organisation der Vereinten Nationen. Sie hilft zum Beispiel, Seuchen zu bekämpfen und Impfstoffe weltweit zu verteilen. Die AfD will, dass die WHO anders bezahlt wird. Klappt das nicht, soll Deutschland austreten.", "you": "Bei der nächsten Pandemie wäre Deutschland nicht mehr Teil der weltweiten Zusammenarbeit gegen die Krankheit.", "quote": ["Sollte diese Reform nicht möglich sein, sprechen wir uns für einen Austritt Deutschlands aus der WHO aus."], "marks": ["Austritt Deutschlands aus der WHO"], "pdfpage": 30, "page": [29]}, {"cat": "medien", "icon": "tv", "title": "Kein Rundfunkbeitrag mehr – und ARD & ZDF stark verkleinert.", "simple": "Die AfD will den Rundfunkbeitrag abschaffen. Der öffentlich-rechtliche Rundfunk (ARD, ZDF, Deutschlandfunk) soll stark verkleinert werden. Sie wirft ihm „Manipulation“ vor.", "you": "Deine Familie würde rund 18 € im Monat sparen. Aber ob es Sendungen wie logo!, die Sendung mit der Maus oder die Tagesschau so noch gibt, wäre unsicher. Übrig bleiben soll nur eine „Grundversorgung“.", "quote": ["So sind die Grunderwerbsteuer für Selbstnutzer, die Grundsteuer und der Rundfunkbeitrag (GEZ) aufzuheben", "Der strukturell, personell und finanziell eng mit den etablierten Parteien vernetzte Apparat nutzt diese Macht entgegen den Anforderungen des Medienstaatsvertrags gezielt zur Meinungsmache bis hin zur Manipulation.", "Er muss grundlegend reformiert, verschlankt und entideologisiert werden."], "marks": ["Rundfunkbeitrag (GEZ) aufzuheben", "Manipulation", "verschlankt"], "pdfpage": 37, "page": [36, 174]}, {"cat": "medien", "icon": "phone", "title": "Weniger Regeln gegen Hass und Lügen im Netz.", "simple": "Es gibt Gesetze, die Plattformen wie TikTok oder Instagram verpflichten, strafbare Hass-Posts schnell zu löschen. Und es gibt Faktenchecker, die prüfen, ob Behauptungen im Netz stimmen. Die AfD nennt das „Zensur“. Sie will solche Regeln abschaffen, und Faktenchecker sollen kein Geld vom Staat bekommen.", "you": "In deinem Feed könnten mehr Hass-Kommentare und Falschmeldungen stehen bleiben – und es wäre schwerer herauszufinden, was stimmt.", "quote": ["Staatliche Zensurvorschriften und staatlich aufgezwungene Abkommen mit privaten Unternehmen, die Zensurmaßnahmen durchführen, werden wir umgehend abschaffen.", "Selbst ernannte „Faktenprüfer“ und Meinungswächter dürfen keine staatliche Finanzierung erhalten."], "marks": ["umgehend abschaffen", "keine staatliche Finanzierung"], "pdfpage": 132, "page": [131]}, {"cat": "medien", "icon": "candle", "title": "Nicht mehr so viel an die dunklen Zeiten erinnern.", "simple": "In Deutschland wird viel an die Verbrechen der Nazi-Zeit erinnert – in der Schule, mit Gedenktagen und Denkmälern. Damit so etwas nie wieder passiert. Die AfD schreibt, die Erinnerung dürfe sich nicht nur auf die „Tiefpunkte“ konzentrieren. Sie ist auch gegen das Umbenennen von Straßen und gegen die pauschale Rückgabe von Gegenständen aus der Kolonialzeit.", "you": "Im Geschichtsunterricht und an Gedenktagen könnte es weniger um die Verbrechen der Vergangenheit gehen – und mehr um Stolz auf die Nation.", "quote": ["Die deutsche Geschichte ist in ihrer Gänze zu würdigen. Die offizielle Erinnerungskultur darf sich nicht nur auf die Tiefpunkte unserer Geschichte konzentrieren, sie muss auch die Höhepunkte im Blick haben. Ein Volk ohne Nationalbewusstsein kann auf die Dauer nicht bestehen.", "Wir wenden uns gegen die zunehmend aggressiven Versuche einer ideologisch geprägten, moralisierenden Umdeutung der Geschichte, die sich an der Schleifung von Denkmälern und Umbenennung von Straßen festmacht."], "note": "Der AfD-Politiker Björn Höcke nannte das Holocaust-Mahnmal in Berlin 2017 ein „Denkmal der Schande“ und forderte eine „erinnerungspolitische Wende um 180 Grad“.", "marks": ["Tiefpunkte", "Nationalbewusstsein", "Umbenennung von Straßen"], "pdfpage": 172, "page": [171]}];
+
+// Auf- und Zuklappen: Höhe wird gemessen, danach wieder "auto" – so passt sich die Karte immer an
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+function slide(box, open){
+  if (box.getAnimations) box.getAnimations().forEach(a => a.cancel());
+  box.dataset.open = open;
+  if (open) box.hidden = false;
+  if (calm.matches || !box.animate) { box.hidden = !open; return; }
+  const h = box.scrollHeight + "px";
+  const a = box.animate(open ? [{height:"0px"},{height:h}] : [{height:h},{height:"0px"}],
+                        {duration: open ? 350 : 280, easing: "cubic-bezier(.2,.75,.2,1)"});
+  box.dataset.open = open;
+  if (!open) setTimeout(() => { if (box.dataset.open === "false") box.hidden = true; }, 290);
+}
+const esc = s => s.replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+const grid = document.getElementById("grid");
+
+CARDS.forEach((d, i) => {
+  const cat = CATS[d.cat];
+  const pages = "S. " + d.page.join(", ");
+  const markUp = q => { let h = esc(q); (d.marks || []).forEach(m => { const em = esc(m); const i = h.indexOf(em); if (i > -1) h = h.slice(0, i) + "<mark>" + em + "</mark>" + h.slice(i + em.length); }); return h; };
+  const quote = d.quote.map(q => "<p>" + markUp(q) + "</p>").join('<span class="gap">[…]</span>');
+  const el = document.createElement("article");
+  el.className = "card";
+  el.dataset.cat = d.cat;
+  el.style.setProperty("--bg", cat.bg);
+  el.tabIndex = 0;
+  el.setAttribute("role", "button");
+  el.setAttribute("aria-pressed", "false");
+  el.setAttribute("aria-label", d.title + " – Karte umdrehen für den Originaltext");
+  el.innerHTML = `
+    <div class="inner">
+      <div class="face front">
+        <div class="panel"><span class="pill cat">${cat.name}</span>${iconSVG(d.icon)}</div>
+        <div class="head">
+          <h2>${esc(d.title)}</h2>
+          <div class="btns">
+            <button class="more m-simple" type="button" data-t="simple" aria-expanded="false" aria-controls="s-${i}"><i aria-hidden="true">+</i><span>Mehr</span></button>
+            <button class="more m-you you-btn" type="button" data-t="you" aria-expanded="false" aria-controls="y-${i}"><i aria-hidden="true">+</i><span>Was heißt das für dich?</span></button>
+          </div>
+          <div class="reveal r-simple" id="s-${i}" hidden><div><div class="you"><p class="simple">${esc(d.simple)}</p></div></div></div>
+          <div class="reveal r-you" id="y-${i}" hidden><div><div class="you"><p>${esc(d.you)}</p></div></div></div>
+          <span class="hint" aria-hidden="true">↻ Aufdecken: So steht es im Programm</span>
+        </div>
+      </div>
+      <div class="face back">
+        <div class="top"><span class="pill">${pages}</span></div>
+        <h4>Aufgedeckt · Originaltext AfD-Wahlprogramm 2025</h4>
+        <div class="quote">${quote}</div>
+        ${d.note ? `<div class="note"><b>Hintergrund:</b> ${esc(d.note)}</div>` : ""}
+        <div class="src"><span>Wörtlich zitiert</span><a href="${PDF}#page=${d.pdfpage}" target="_blank" rel="noopener">Im PDF prüfen ↗</a></div>
+      </div>
+    </div>`;
+  const toggle = () => { const on = el.classList.toggle("flipped"); el.setAttribute("aria-pressed", on); };
+  const btns = [...el.querySelectorAll(".more")];
+  const setOpen = (b, open) => {
+    const was = el.classList.contains("open-" + b.dataset.t);
+    el.classList.toggle("open-" + b.dataset.t, open);
+    b.setAttribute("aria-expanded", open);
+    if (b.dataset.t === "simple") b.lastElementChild.textContent = open ? "Weniger" : "Mehr";
+    if (was !== open) slide(el.querySelector(".r-" + b.dataset.t), open);
+  };
+  btns.forEach(b => b.addEventListener("click", e => {
+    e.stopPropagation();
+    const open = !el.classList.contains("open-" + b.dataset.t);
+    btns.forEach(o => setOpen(o, o === b && open)); // immer nur ein Kasten offen
+  }));
+  el.addEventListener("click", e => { if (e.target.closest("a, .more")) return; toggle(); });
+  el.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target === el) { e.preventDefault(); toggle(); } });
+  grid.appendChild(el);
+});
+
+// Plakat: antippen/Tastatur öffnet es
+const poster = document.getElementById("poster");
+const openP = () => poster.classList.toggle("open");
+poster.addEventListener("click", openP);
+poster.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openP(); } });
+
+// Filter
+const chips = document.getElementById("chips");
+const spacer = chips.querySelector(".spacer");
+const countEl = document.getElementById("count");
+const mk = (key, label, bg) => {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "chip" + (bg ? "" : " all"); b.dataset.key = key;
+  b.innerHTML = (bg ? `<span class="dot" style="--bg:${bg}"></span>` : "") + label;
+  b.addEventListener("click", () => {
+    filter(key);
+    // nach jedem Filterklick zum Anfang der Karten springen (direkt unter die Filterleiste)
+    const bar = document.querySelector(".toolbar");
+    const y = grid.getBoundingClientRect().top + scrollY - bar.offsetHeight - 16;
+    if (scrollY > y) scrollTo({ top: y, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  });
+  chips.insertBefore(b, spacer);
+};
+mk("all", "Alle Themen");
+Object.entries(CATS).forEach(([k, v]) => { if (CARDS.some(d => d.cat === k)) mk(k, v.name, v.bg); });
+function filter(key){
+  let n = 0;
+  chips.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.key === key));
+  grid.querySelectorAll(".card").forEach(c => { const show = key === "all" || c.dataset.cat === key; c.hidden = !show; if (show) n++; });
+  countEl.textContent = n + (n === 1 ? " Karte" : " Karten");
+}
+filter("all");
+
+</script>
+</body>
+</html>
