@@ -31,6 +31,7 @@
   .hero-actions{display:flex;gap:10px;max-width:330px}
   .btn{flex:1;display:inline-flex;justify-content:center;align-items:center;gap:8px;font:inherit;font-size:14px;font-weight:600;padding:13px 18px;border-radius:10px;border:0;background:var(--ink);color:#fff;cursor:pointer;text-decoration:none}
   .btn-sq{width:46px;flex:none;display:grid;place-items:center;border-radius:10px;background:var(--soft);text-decoration:none}
+  .heft{display:flex;margin-top:28px;max-width:330px}
   .hero-note{font-size:12px;color:var(--muted);margin-top:14px;border-top:1px solid #222;padding-top:10px;max-width:330px}
   /* Plakat zum Aufdecken */
   .poster{position:relative;aspect-ratio:1/1;width:100%;max-width:560px;justify-self:end;border-radius:22px;overflow:hidden;cursor:pointer;--cut:64%;container-type:inline-size}
@@ -201,7 +202,8 @@
   <div>
     <h1>Einfach gesagt.<br>Wörtlich zitiert.<br><span style="background:linear-gradient(transparent 60%,var(--marker) 60%)">Aufgedeckt.</span></h1>
     <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie übersetzt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf der Rückseite jeder Karte das Original, mit Seitenzahl.</p>
-
+    <div class="heft"><a class="btn" href="AfD-Wahlprogramm-einfach-erklaert.pdf" download><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Alle Karten als PDF-Heft</a></div>
+    <p class="hero-note">44 Seiten zum Ausdrucken, für den Unterricht und zum Weiterschicken.</p>
   </div>
   <div class="poster" id="poster" role="button" tabindex="0" aria-label="Plakat aufdecken">
     <div class="under">
@@ -249,6 +251,7 @@
     </div>
     <div class="box">
       <h3>Selbst nachlesen</h3>
+      <p><a href="AfD-Wahlprogramm-einfach-erklaert.pdf" download>Alle Karten als PDF-Heft ↓</a></p>
       <p><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf" target="_blank" rel="noopener">Das ganze Wahlprogramm (PDF, afd.de) ↗</a></p>
       <p><a href="https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/" target="_blank" rel="noopener">Die AfD erklärt von der Bundeszentrale für politische Bildung ↗</a></p>
     </div>

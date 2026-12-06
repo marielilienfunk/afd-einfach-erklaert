@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Was will die AfD wirklich? – Das Wahlprogramm einfach erklärt</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--ink:#111;--muted:#7a7a7a;--soft:#f3f3f3;--afd:#009ee0;--marker:#ffe94a;
+  --sans:"Helvetica Neue","Inter",Helvetica,Arial,sans-serif}
+html,body{margin:0;background:#888}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+mark{background:var(--marker);color:#111;padding:0 .12em;border-radius:1mm;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;background:#fff;break-after:page;page-break-after:always;padding:16mm 16mm 0}
+@media screen{.pg{margin:0 auto 8mm}}
+.foot{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--muted);font-weight:500}
+.foot a{text-decoration:none}
+.kicker{display:inline-block;font-size:9pt;font-weight:500;background:#e4e4e4;border-radius:99px;padding:1.2mm 3.4mm}
+h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;margin:6mm 0 7mm}
+.pill{font-size:8.5pt;font-weight:500;border-radius:99px;padding:1mm 3mm;white-space:nowrap;background:rgba(255,255,255,.55)}
+.pill.grey{background:#e4e4e4}
+
+/* Titel */
+.cover{padding:0;background:#111}
+.cover .paper{position:absolute;inset:0;width:100%;height:100%}
+.cover .under{position:absolute;right:14mm;bottom:15mm;color:#fff;display:flex;flex-direction:column;align-items:flex-end;gap:3mm;text-align:right}
+.cover .under small{font-size:10.5pt;color:#9a9a9a;margin-bottom:1mm}
+.cover .under span{font-size:19pt;font-weight:600;letter-spacing:-.03em;line-height:1.05;white-space:nowrap}
+.cover .under mark{padding:0 .18em}
+.cover .cv{position:absolute;left:16mm;top:16mm;right:16mm;color:#fff}
+.cover .tag{display:inline-block;font-size:10pt;font-weight:500;background:rgba(255,255,255,.22);border-radius:99px;padding:1.4mm 4mm}
+.cover h1{font-size:68pt;line-height:.93;letter-spacing:-.055em;font-weight:600;margin:12mm 0 8mm}
+.cover .sub{font-size:13pt;line-height:1.4;max-width:120mm;margin:0;font-weight:500}
+
+/* So liest du */
+.lead{font-size:12pt;line-height:1.5;color:#333;max-width:150mm;margin:0 0 10mm}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-bottom:9mm}
+.step>b{display:grid;place-items:center;width:9mm;height:9mm;border-radius:50%;background:var(--ink);color:#fff;font-size:11pt;margin-bottom:3.5mm}
+.step>p{font-size:10pt;line-height:1.4;color:#333;margin:3.5mm 0 0}
+.demo{border-radius:5mm;padding:4.5mm;min-height:42mm}
+.demo h5{font-size:10pt;margin:0 0 2mm;letter-spacing:-.01em}
+.demo p{font-size:10pt;line-height:1.4;margin:0}
+.d1{background:var(--soft)}
+.d2{background:#8fcdf0}
+.d3{background:#fff;box-shadow:inset 0 0 0 .7mm var(--afd)}
+.hint{font-size:10.5pt;line-height:1.5;background:var(--soft);border-radius:5mm;padding:5mm 6mm;margin-bottom:4mm}
+.hint.blue{background:#e3f4fc}
+.hint .mk{background:var(--marker);border-radius:1mm;padding:0 1.5mm;font-weight:600}
+.hint .gp{color:var(--muted);background:#fff;border-radius:99px;padding:0 2mm}
+
+/* Inhalt */
+.toc-h{font-size:26pt!important;margin:5mm 0 7mm!important}
+.toc .cols{display:grid;grid-template-columns:1fr 1fr;gap:9mm}
+.tg{margin-bottom:4.5mm;break-inside:avoid}
+.tg h6{display:flex;align-items:center;gap:2.2mm;font-size:10.5pt;margin:0 0 1.6mm;letter-spacing:-.01em}
+.dot{width:3.4mm;height:3.4mm;border-radius:50%;flex:none}
+.row{display:flex;justify-content:space-between;gap:4mm;font-size:8.5pt;line-height:1.28;padding:.9mm 0;border-top:.25mm solid #e6e6e6;text-decoration:none;color:#333}
+.row i{font-style:normal;font-weight:600;color:#111}
+
+/* Kartenseite */
+.card .panel{background:var(--bg);border-radius:7mm;padding:7mm 8mm 8mm;height:80mm;position:relative;display:flex;flex-direction:column;justify-content:flex-end}
+.ptop{position:absolute;top:7mm;left:8mm;right:8mm;display:flex;justify-content:space-between;align-items:center}
+.num{font-size:9pt;font-weight:600;letter-spacing:.02em}
+.panel .ico{position:absolute;right:10mm;top:18mm;width:26mm;height:26mm}
+.card h2{font-size:28pt;line-height:1.02;letter-spacing:-.045em;font-weight:600;margin:0;max-width:150mm}
+.card.long .panel{height:64mm}
+.card.long h2{font-size:25pt}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
+.box{border-radius:6mm;padding:5.5mm 6mm}
+.box h5{font-size:10.5pt;margin:0 0 2.2mm;letter-spacing:-.01em}
+.box p{margin:0;font-size:10.5pt;line-height:1.5}
+.simple{background:var(--soft);color:#333}
+.you{background:var(--bg)}
+.you p{font-weight:500;color:#111}
+.back{margin-top:4mm;border-radius:6mm;box-shadow:inset 0 0 0 .7mm var(--afd);padding:6mm 7mm}
+.btop{display:flex;justify-content:space-between;align-items:center;margin-bottom:3.5mm}
+.flip{display:inline-flex;align-items:center;gap:2mm;font-size:9.5pt;font-weight:600;color:var(--afd)}
+.flip svg{width:4mm;height:4mm}
+.quote{font-size:12pt;line-height:1.45;letter-spacing:-.01em;font-weight:500}
+.quote p{margin:0 0 .5em}
+.quote p:first-child::before{content:"„"}
+.quote p:last-child::after{content:"“"}
+.quote .gap{display:inline-block;color:var(--muted);font-size:9pt;margin:0 0 .5em;background:var(--soft);border-radius:99px;padding:.3mm 2.5mm}
+.note{margin-top:3mm;font-size:9.5pt;line-height:1.45;background:#e3f4fc;border-radius:4mm;padding:3.5mm 4.5mm}
+.src{margin-top:4mm;display:flex;justify-content:space-between;align-items:center;font-size:8.5pt;color:var(--afd);font-weight:500}
+.src a{color:#fff;background:var(--afd);font-weight:600;text-decoration:none;padding:1.8mm 3.5mm;border-radius:2.5mm}
+
+/* Schluss */
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-bottom:8mm}
+.q{background:var(--soft);border-radius:6mm;padding:5.5mm 6mm;display:flex;gap:4mm;align-items:flex-start}
+.q b{flex:none;display:grid;place-items:center;width:8mm;height:8mm;border-radius:50%;background:var(--marker);font-size:10pt}
+.q p{margin:0;font-size:11pt;line-height:1.45;font-weight:500}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.end .box{background:#fff;box-shadow:inset 0 0 0 .3mm #ddd}
+.end h4{font-size:13pt;letter-spacing:-.03em;margin:0 0 2.5mm;line-height:1.1}
+.end .box p{font-size:9pt;line-height:1.45;color:#444;margin:0 0 2mm}
+.end .box a{font-weight:600;color:#111}
+.small{font-size:8.5pt;color:var(--muted);margin:7mm 0 0}
+</style></head><body>
+
+<section class="pg cover">
+  <div class="under">
+    <small>Was wirklich drinsteht:</small>
+    <span><mark>„Remigration“</mark></span>
+    <span>Strafen <mark>ab 12 Jahren</mark></span>
+    <span>Zurück zur <mark>eigenen Währung</mark></span>
+    <span>Raus aus dem <mark>Klimaabkommen</mark></span>
+    <span>Kein <mark>Kinderrecht</mark> im Grundgesetz</span>
+  </div>
+  <svg class="paper" viewBox="0 0 210 297" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="fl" x1="32.4" y1="140.2" x2="121.2" y2="218.6" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#e9f6fd"/><stop offset=".55" stop-color="#bfe3f6"/><stop offset="1" stop-color="#8fcdee"/>
+      </linearGradient>
+      <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="2" dy="-2" stdDeviation="3" flood-opacity=".28"/></filter>
+    </defs>
+    <polygon points="0.0,0.0 210.0,0.0 210.0,118.0 52.0,297.0 0.0,297.0" fill="#009ee0"/>
+    <polygon points="210.0,118.0 52.0,297.0 32.4,140.2" fill="url(#fl)" filter="url(#sh)"/>
+  </svg>
+  <div class="cv">
+    <span class="tag">Bundestagswahl 2025 · Heft zum Nachlesen</span>
+    <h1>Was will<br>die AfD<br>wirklich?</h1>
+    <p class="sub">Das Wahlprogramm einfach erklärt.<br>40 Forderungen – und daneben<br>der Originaltext, Wort für Wort.</p>
+  </div>
+</section>
+<section class="pg how">
+  <span class="kicker">So liest du dieses Heft</span>
+  <h2 class="big">Eine Seite,<br>eine Forderung.</h2>
+  <p class="lead">Die AfD hat ihre Pläne auf 177 Seiten in schwieriger Sprache aufgeschrieben. Wir haben sie übersetzt: Was will die Partei, und was hieße das für dich? Damit niemand sagt, das sei erfunden, steht auf jeder Seite auch das Original – mit Seitenzahl.</p>
+  <div class="steps">
+    <div class="step"><b>1</b><div class="demo d1"><h5>Was will die AfD?</h5><p>Die Forderung in einfachen Worten.</p></div><p>Erst lesen, worum es geht.</p></div>
+    <div class="step"><b>2</b><div class="demo d2"><h5>Was heißt das für dich?</h5><p>Was sich für dich, deine Familie oder Freunde ändern würde.</p></div><p>Dann überlegen, wen es trifft.</p></div>
+    <div class="step"><b>3</b><div class="demo d3"><h5>Aufgedeckt · S. 101</h5><p>„… heißt <mark>Remigration</mark> …“</p></div><p>Zum Schluss selbst prüfen: Das steht wirklich so drin.</p></div>
+  </div>
+  <div class="hint"><span class="mk">gelb</span> Gelb markiert sind die wichtigsten Wörter im Originaltext. <span class="gp">[…]</span> heißt: Hier haben wir das Zitat gekürzt.</div>
+  <div class="hint blue"><b>Für Schule und Gruppen:</b> Jede Seite steht für sich. Ihr könnt einzelne Seiten ausdrucken, verteilen und darüber reden. Fragen dazu findet ihr auf der letzten Seite.</div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>2</span></div>
+</section>
+<section class="pg toc">
+  <span class="kicker">Inhalt</span>
+  <h2 class="big toc-h">40 Forderungen in 11 Themen.</h2>
+  <div class="cols"><div><div class="tg"><h6><span class="dot" style="background:#8fcdf0"></span>Migration</h6><a class="row" href="#k0"><span>Viele Geflüchtete sollen Deutschland wieder verlassen.</span><i>4</i></a><a class="row" href="#k1"><span>Hier geboren heißt nicht mehr automatisch: deutsch.</span><i>5</i></a><a class="row" href="#k2"><span>Asyl soll kein Grundrecht mehr sein.</span><i>6</i></a><a class="row" href="#k3"><span>Kein Geld mehr für Rettungsschiffe im Mittelmeer.</span><i>7</i></a><a class="row" href="#k4"><span>Mitten in der Ausbildung abgeschoben werden – das soll wieder möglich sein.</span><i>8</i></a></div><div class="tg"><h6><span class="dot" style="background:#ffe38a"></span>Geld &amp; Arbeit</h6><a class="row" href="#k5"><span>Ohne deutschen Pass: Hilfe vom Staat erst nach 10 Jahren Arbeit.</span><i>9</i></a><a class="row" href="#k6"><span>Wer länger arbeitslos ist, soll Pflicht-Arbeit machen.</span><i>10</i></a><a class="row" href="#k7"><span>Zurück zu einer eigenen deutschen Währung, z. B. der D-Mark.</span><i>11</i></a><a class="row" href="#k8"><span>Wer sehr viel erbt, soll keine Steuer mehr zahlen.</span><i>12</i></a><a class="row" href="#k9"><span>Die Mietpreisbremse soll weg.</span><i>13</i></a><a class="row" href="#k10"><span>100 Euro im Monat fürs Sparen – aber nur für deutsche Babys.</span><i>14</i></a></div><div class="tg"><h6><span class="dot" style="background:#f8bd8c"></span>Klima &amp; Energie</h6><a class="row" href="#k11"><span>Die AfD bezweifelt, dass Menschen den Klimawandel verursachen.</span><i>15</i></a><a class="row" href="#k12"><span>Mehr Kohle, wieder Atomkraft, wieder Gas aus Russland.</span><i>16</i></a><a class="row" href="#k13"><span>Keine neuen Windräder mehr.</span><i>17</i></a></div><div class="tg"><h6><span class="dot" style="background:#a8b6e6"></span>Europa &amp; Welt</h6><a class="row" href="#k14"><span>Die Strafen gegen Russland sollen sofort aufhören.</span><i>18</i></a><a class="row" href="#k15"><span>Die EU, wie wir sie kennen, soll es nicht mehr geben.</span><i>19</i></a></div><div class="tg"><h6><span class="dot" style="background:#c9b0f0"></span>Demokratie</h6><a class="row" href="#k16"><span>Den Verfassungsschutz umbauen – der die AfD selbst beobachtet.</span><i>20</i></a><a class="row" href="#k17"><span>Volksabstimmungen wie in der Schweiz.</span><i>21</i></a></div><div class="tg"><h6><span class="dot" style="background:#f2a6a2"></span>Jugend &amp; Schule</h6><a class="row" href="#k18"><span>Schon 12-Jährige sollen vor Gericht bestraft werden können.</span><i>22</i></a><a class="row" href="#k19"><span>Die Wehrpflicht soll zurückkommen.</span><i>23</i></a><a class="row" href="#k20"><span>Kinder mit Behinderung sollen wieder eher auf eigene Schulen.</span><i>24</i></a><a class="row" href="#k21"><span>Keine extra Kinderrechte im Grundgesetz.</span><i>25</i></a></div></div><div><div class="tg"><h6><span class="dot" style="background:#eaa7d6"></span>Frauen</h6><a class="row" href="#k22"><span>Frauenquote und Gleichstellungsgesetze sollen weg.</span><i>26</i></a><a class="row" href="#k23"><span>Geld fürs Zuhausebleiben – statt mehr Kita-Plätze.</span><i>27</i></a><a class="row" href="#k24"><span>Gendern soll in Ämtern verboten werden.</span><i>28</i></a><a class="row" href="#k25"><span>Schwangere sollen bei der Beratung Ultraschallbilder gezeigt bekommen.</span><i>29</i></a></div><div class="tg"><h6><span class="dot" style="background:#a6e0c8"></span>Queer</h6><a class="row" href="#k26"><span>Familie heißt für die AfD: Vater, Mutter, Kinder.</span><i>30</i></a><a class="row" href="#k27"><span>Weniger Schutz vor Diskriminierung.</span><i>31</i></a><a class="row" href="#k28"><span>Lernen, dass es verschiedene Arten zu lieben gibt? Für die AfD „Indoktrination“.</span><i>32</i></a><a class="row" href="#k29"><span>Das Selbstbestimmungsgesetz soll komplett weg.</span><i>33</i></a><a class="row" href="#k30"><span>Trans-Jugendliche sollen bis 18 keine Behandlung bekommen.</span><i>34</i></a></div><div class="tg"><h6><span class="dot" style="background:#e6d3b3"></span>Religion</h6><a class="row" href="#k31"><span>Kein Kopftuch mehr in der Schule.</span><i>35</i></a><a class="row" href="#k32"><span>Keine Minarette, kein Gebetsruf.</span><i>36</i></a><a class="row" href="#k33"><span>Kein Islamunterricht in der Schule.</span><i>37</i></a></div><div class="tg"><h6><span class="dot" style="background:#d4e57a"></span>Gesundheit</h6><a class="row" href="#k34"><span>Die Masern-Impfpflicht für Kinder soll weg.</span><i>38</i></a><a class="row" href="#k35"><span>Kiffen soll für Erwachsene wieder verboten werden.</span><i>39</i></a><a class="row" href="#k36"><span>Notfalls raus aus der Weltgesundheitsorganisation.</span><i>40</i></a></div><div class="tg"><h6><span class="dot" style="background:#4fb2e6"></span>Medien &amp; Kultur</h6><a class="row" href="#k37"><span>Kein Rundfunkbeitrag mehr – und ARD &amp; ZDF stark verkleinert.</span><i>41</i></a><a class="row" href="#k38"><span>Weniger Regeln gegen Hass und Lügen im Netz.</span><i>42</i></a><a class="row" href="#k39"><span>Nicht mehr so viel an die dunklen Zeiten erinnern.</span><i>43</i></a></div></div></div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>3</span></div>
+</section>
+<section class="pg card" id="k0" style="--bg:#8fcdf0">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Migration</span><span class="num">01 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M8 7v13M16 7v13"/></svg>
+    <h2>Viele Geflüchtete sollen Deutschland wieder verlassen.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD nennt ihren Plan „Remigration“. Wer vor Krieg geflohen ist, soll zurück, sobald die AfD das Heimatland wieder für sicher hält – zum Beispiel Syrien. Das gilt auch für Menschen, die schon viele Jahre hier leben.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Vielleicht ist in deiner Klasse jemand, dessen Familie aus Syrien geflohen ist. Nach diesem Plan könnte sie ihr Recht verlieren, hierzubleiben. Eine Ausnahme für Familien, die gut eingelebt sind, steht nicht im Programm.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 101</span></div>
+    <div class="quote"><p>Unser Maßnahmenkatalog zur Umkehr dieses migrationspolitischen Staatsversagens heißt <mark>Remigration</mark></p><span class="gap">[…]</span><p>Wenn der Fluchtgrund entfällt – wie aktuell in Syrien –, <mark>endet der Schutzanspruch</mark>, der zeitlich begrenzt ist und keinesfalls eine Anwartschaft auf eine dauerhafte Einwanderung begründet. Hierzu sind <mark>umgehend Widerrufsverfahren einzuleiten</mark></p></div>
+    <div class="note"><b>Hintergrund:</b> „Remigration“ wurde zum Unwort des Jahres 2023 gewählt. In rechtsextremen Kreisen wird das Wort auch für Pläne benutzt, Menschen mit Migrationsgeschichte aus Deutschland zu drängen – selbst wenn sie deutsche Staatsbürger sind.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=102">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>4</span></div>
+</section>
+<section class="pg card" id="k1" style="--bg:#8fcdf0">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Migration</span><span class="num">02 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4M14 10h4.5M14 13.5h3"/></svg>
+    <h2>Hier geboren heißt nicht mehr automatisch: deutsch.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute wird ein Kind ausländischer Eltern, das in Deutschland geboren wird, oft automatisch Deutsch (wenn ein Elternteil schon lange hier lebt). Die AfD will das abschaffen. Deutsch soll man vor allem durch deutsche Eltern sein.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Hat keins deiner Eltern einen deutschen Pass, wärst du kein Deutscher und keine Deutsche – auch wenn du hier geboren bist. Einbürgern ginge frühestens nach 10 Jahren, und nur, wenn ein Amt es will. Ein Recht darauf hättest du nicht mehr.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 110</span></div>
+    <div class="quote"><p><mark>zu dem Rechtszustand zurückkehren, wie er bis 1990 bestanden hat</mark>, also dem Erwerb der deutschen Staatsangehörigkeit durch Geburt als Kind zumindest eines deutschen Elternteils sowie als Ermessensentscheidung im Interesse des Gemeinwesens.</p><span class="gap">[…]</span><p>Den Erwerb der deutschen Staatsangehörigkeit durch Geburt im Inland für Kinder ausländischer Eltern werden wir ebenso wie den Einbürgerungsanspruch wegen längeren Aufenthalts im Inland <mark>wieder abschaffen</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=111">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>5</span></div>
+</section>
+<section class="pg card" id="k2" style="--bg:#8fcdf0">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Migration</span><span class="num">03 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0z"/><path d="M12 12v6.5a2 2 0 0 0 4 0M12 3v-.5"/></svg>
+    <h2>Asyl soll kein Grundrecht mehr sein.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute steht im Grundgesetz: Wer verfolgt wird, hat ein Recht auf Asyl in Deutschland. Die AfD will dieses persönliche Recht abschaffen und durch eine Regel ersetzen, die man leichter ändern kann. Außerdem sollen Menschen ihren Asylantrag außerhalb Deutschlands stellen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Kinder, die mit ihren Familien vor Krieg oder Verfolgung fliehen – so wie vielleicht jemand in deiner Klasse –, hätten keinen im Grundgesetz garantierten Anspruch mehr auf Schutz.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 103</span></div>
+    <div class="quote"><p><mark>Umwandlung des individuellen Asylrechts</mark> hin zu einer institutionellen Garantie oder einer einfachgesetzlichen Regelung</p><span class="gap">[…]</span><p>Wir werden uns dafür einsetzen, dass Asylverfahren und Anträge auf subsidiären Schutz zukünftig <mark>außerhalb Deutschlands</mark> gestellt und bearbeitet werden</p></div>
+    <div class="note"><b>Hintergrund:</b> Das Asylrecht steht seit 1949 im Grundgesetz. Es ist eine Lehre aus der Nazi-Zeit, als viele Menschen aus Deutschland fliehen mussten und von anderen Ländern abgewiesen wurden.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=104">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>6</span></div>
+</section>
+<section class="pg card" id="k3" style="--bg:#8fcdf0">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Migration</span><span class="num">04 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h16l-2 4H6z"/><path d="M12 14V4l5.5 7.5H12M3 21c1.5 0 2-.8 3-.8s1.5.8 3 .8 2-.8 3-.8 1.5.8 3 .8 2-.8 3-.8 1.5.8 3 .8"/></svg>
+    <h2>Kein Geld mehr für Rettungsschiffe im Mittelmeer.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Viele Menschen versuchen, in kleinen Booten über das Mittelmeer nach Europa zu kommen. Freiwillige retten mit Schiffen Menschen, die sonst ertrinken würden. Die AfD will die staatliche Förderung dafür sofort stoppen. Gerettete sollen nach Nordafrika gebracht werden.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Für dich ändert sich direkt wenig. Es geht um die Frage, ob Deutschland mithilft, Menschen vor dem Ertrinken zu retten.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 104</span></div>
+    <div class="quote"><p>Wir werden die Förderung für die sogenannte zivile Seenotrettung im Mittelmeer <mark>sofort einstellen</mark> und mit den Maghreb-Staaten Abkommen abschließen, welche die <mark>Verbringung von geretteten Migranten</mark> in die betreffenden Staaten sicherstellen</p></div>
+    <div class="note"><b>Hintergrund:</b> Laut der UN-Organisation für Migration (IOM) sind seit 2014 mehr als 30.000 Menschen im Mittelmeer gestorben oder verschwunden.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=105">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>7</span></div>
+</section>
+<section class="pg card" id="k4" style="--bg:#8fcdf0">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Migration</span><span class="num">05 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a8 8 0 0 1 16 0M2.5 17h19M10 9.5V7h4v2.5"/></svg>
+    <h2>Mitten in der Ausbildung abgeschoben werden – das soll wieder möglich sein.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute gilt: Wer als Geflüchtete oder Geflüchteter kein Asyl bekommt, aber eine Ausbildung macht oder fest arbeitet, darf oft bleiben. Die AfD will diese Regeln abschaffen. Menschen im Asylverfahren sollen außerdem keine normale Arbeit mehr annehmen dürfen – nur Pflicht-Arbeit für die Allgemeinheit.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Ein älterer Mitschüler, der gerade Bäcker oder Pfleger lernt, könnte mitten in der Ausbildung abgeschoben werden. Dem Betrieb fehlt dann ein Azubi.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 104, 107</span></div>
+    <div class="quote"><p>Abschaffung aller Bleiberechtsregelungen für ausreisepflichtige Personen, insbesondere auch der <mark>Ausbildungs- und Beschäftigungsduldung</mark> und des Chancenaufenthaltsrechts</p><span class="gap">[…]</span><p><mark>Keine Arbeitserlaubnis</mark> außerhalb verpflichtender gemeinnütziger Arbeitsgelegenheiten mehr für Asylantragsteller und abgelehnte Asylbewerber</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=105">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>8</span></div>
+</section>
+<section class="pg card" id="k5" style="--bg:#ffe38a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Geld &amp; Arbeit</span><span class="num">06 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V5.5A1.5 1.5 0 0 0 17.5 4h-12A2.5 2.5 0 0 0 3 6.5v11A2.5 2.5 0 0 0 5.5 20h14a1.5 1.5 0 0 0 1.5-1.5V15"/><path d="M3 6.5A2.5 2.5 0 0 0 5.5 9h14A1.5 1.5 0 0 1 21 10.5V15h-4a2 2 0 0 1 0-4h4"/></svg>
+    <h2>Ohne deutschen Pass: Hilfe vom Staat erst nach 10 Jahren Arbeit.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Bürgergeld ist Geld vom Staat für Menschen, die keine Arbeit haben und kein Geld mehr. Wer keinen deutschen Pass hat, soll es nur bekommen, wenn er vorher 10 Jahre lang gearbeitet hat – und dann höchstens ein Jahr lang.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Stell dir vor, deine Mutter hat keinen deutschen Pass, arbeitet 6 Jahre hier, zahlt Steuern – und verliert dann den Job. Ist das Arbeitslosengeld aufgebraucht, gäbe es für eure Familie kein Bürgergeld.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 25</span></div>
+    <div class="quote"><p>eine sozialversicherungspflichtige Erwerbstätigkeit ohne „aufstockende“ Sozialleistungen von <mark>mindestens zehn Jahren</mark> in Deutschland zur Voraussetzung für den Bürgergeld-Bezug ausländischer Staatsangehöriger machen und ihren Bürgergeld-Bezug <mark>auf ein Jahr begrenzen</mark></p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=26">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>9</span></div>
+</section>
+<section class="pg card" id="k6" style="--bg:#ffe38a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Geld &amp; Arbeit</span><span class="num">07 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>
+    <h2>Wer länger arbeitslos ist, soll Pflicht-Arbeit machen.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Wer arbeiten könnte, aber nach 6 Monaten immer noch Bürgergeld bekommt, soll „gemeinnützige Arbeit“ machen müssen – also Arbeit für die Allgemeinheit, die man sich nicht aussucht.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Findet ein Elternteil von dir nach einer Kündigung ein halbes Jahr lang keinen neuen Job, müsste er oder sie Arbeit machen, die das Amt vorgibt – statt sich weiter in Ruhe einen passenden Job zu suchen.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 25</span></div>
+    <div class="quote"><p>erwerbsfähige Bürgergeldempfänger, die nach 6 Monaten noch immer im Leistungsbezug sind, <mark>zu gemeinnütziger Arbeit heranziehen</mark></p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=26">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>10</span></div>
+</section>
+<section class="pg card" id="k7" style="--bg:#ffe38a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Geld &amp; Arbeit</span><span class="num">08 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v.01M18 14.5v.01"/></svg>
+    <h2>Zurück zu einer eigenen deutschen Währung, z. B. der D-Mark.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will wieder eigenes deutsches Geld einführen – statt nur den Euro. Sie schreibt selbst, dass der Wechsel Belastungen bringen würde.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Dein Erspartes, die Preise im Supermarkt, der Urlaub im Ausland: alles müsste umgestellt werden. Wie viel das neue Geld wert wäre, weiß vorher niemand.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 62</span></div>
+    <div class="quote"><p>Der AfD ist bewusst, dass die Wiedereinführung einer stabilen nationalen Währung <mark>nicht ohne Umstellungsbelastungen</mark> erfolgen kann.</p><span class="gap">[…]</span><p>Deshalb muss Deutschland diese „Transferunion“ aufkündigen und den Irrweg der Dauerrettung durch <mark>Wiedereinführung einer nationalen Währung beenden</mark>, ggf. unter paralleler Beibehaltung des Euro oder einer flexiblen ECU-ähnlichen Verrechnungseinheit.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=63">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>11</span></div>
+</section>
+<section class="pg card" id="k8" style="--bg:#ffe38a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Geld &amp; Arbeit</span><span class="num">09 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12l3 5-9 11L3 9z"/><path d="M3 9h18M9.5 4 8 9l4 11 4-11-1.5-5"/></svg>
+    <h2>Wer sehr viel erbt, soll keine Steuer mehr zahlen.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Wenn jemand stirbt und sehr viel Geld, Häuser oder Firmen vererbt, zahlen die Erben heute Steuern. Kinder zahlen aber erst, wenn sie von einem Elternteil mehr als 400.000 € erben. Die AfD will diese Steuer ganz abschaffen – und auch die Steuer auf große Vermögen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Die meisten Familien zahlen nie Erbschaftsteuer. Die Abschaffung hilft also vor allem sehr reichen Familien. Den Bundesländern würden Milliarden fehlen – und die bezahlen zum Beispiel deine Schule.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 60</span></div>
+    <div class="quote"><p>Die AfD will die derzeit zur Erhebung ausgesetzte Vermögensteuer sowie die <mark>Erbschaftssteuer abschaffen</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=61">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>12</span></div>
+</section>
+<section class="pg card" id="k9" style="--bg:#ffe38a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Geld &amp; Arbeit</span><span class="num">10 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2 2M14 9l1.5 1.5"/></svg>
+    <h2>Die Mietpreisbremse soll weg.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>In vielen Städten sind Wohnungen sehr teuer. Die Mietpreisbremse sorgt dafür, dass Vermieter bei einer neuen Vermietung nicht beliebig viel verlangen dürfen. Die AfD lehnt sie ab. Statt neue Sozialwohnungen zu bauen, will sie lieber mehr Wohngeld zahlen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Muss deine Familie umziehen oder suchst du später deine erste eigene Wohnung, könnte die Miete höher sein – weil es in teuren Städten keine Grenze mehr gibt.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 37, 38</span></div>
+    <div class="quote"><p>Der bisherige <mark>soziale Wohnungsbau ist gescheitert</mark>, er kann nur einen Bruchteil der Berechtigten erreichen.</p><span class="gap">[…]</span><p>Die AfD steht für ein ausgewogenes Mietrecht und lehnt staatliche Überregulierungen sowie Investitionshemmnisse wie die <mark>Mietpreisbremse</mark> oder den Mietendeckel ab.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=38">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>13</span></div>
+</section>
+<section class="pg card" id="k10" style="--bg:#ffe38a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Geld &amp; Arbeit</span><span class="num">11 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></svg>
+    <h2>100 Euro im Monat fürs Sparen – aber nur für deutsche Babys.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will für jedes neugeborene Kind ein Sparkonto für die Rente anlegen. Der Staat zahlt bis zum 18. Geburtstag jeden Monat 100 Euro ein. Das gilt aber nur für Kinder mit deutschem Pass. An das Geld kommt man erst mit 65.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Für dich gilt das nicht mehr – nur für Neugeborene. Aber: Zwei Babys, die am selben Tag im selben Krankenhaus geboren werden, würden unterschiedlich behandelt. Eins bekommt über 21.000 Euro angespart, das andere nichts – nur wegen des Passes.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 19</span></div>
+    <div class="quote"><p>Für jedes neugeborene Kind <mark>mit deutscher Staatsangehörigkeit</mark> und dauerhaftem Aufenthalt in Deutschland wird ein individuelles Altersvorsorge-Depot eingerichtet. Bis zum vollendeten 18. Lebensjahr sollen <mark>monatlich 100 Euro</mark> aus Steuermitteln in einen ETF-Sparplan oder Aktienfonds-Sparplan eingezahlt werden.</p><span class="gap">[…]</span><p>Die Auszahlung erfolgt ab dem 65. Lebensjahr über einen Auszahlplan, wobei bis dahin eine Verwendung des Kapitals ausgeschlossen ist.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=20">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>14</span></div>
+</section>
+<section class="pg card" id="k11" style="--bg:#f8bd8c">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Klima &amp; Energie</span><span class="num">12 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></svg>
+    <h2>Die AfD bezweifelt, dass Menschen den Klimawandel verursachen.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Fast alle Klimaforscherinnen und Klimaforscher der Welt sagen: Der Mensch macht die Erde wärmer – vor allem durch Kohle, Öl und Gas. Die AfD sagt, das sei „ungeklärt“. Sie will aus dem Pariser Klimaabkommen aussteigen. Das ist das Versprechen fast aller Länder, die Erderwärmung zu bremsen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Hitzesommer, Dürre und Überschwemmungen werden vor allem deine Generation treffen. Die AfD lehnt aber jede Politik ab, die mit Klimaschutz begründet wird. Deutschland würde also nichts mehr dagegen tun.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 77, 79</span></div>
+    <div class="quote"><p>Die Frage nach dem Anteil des Menschen an diesem ist <mark>wissenschaftlich ungeklärt</mark>.</p><span class="gap">[…]</span><p>Die AfD lehnt daher jede Politik und jede Steuer ab, die sich auf angeblichen Klimaschutz beruft, denn <mark>das Klima kann der Mensch nicht schützen</mark>. Wir wollen zudem <mark>aus dem Pariser Klimaabkommen aussteigen</mark>.</p></div>
+    <div class="note"><b>Hintergrund:</b> Faktencheck: Der Weltklimarat (IPCC) schreibt 2021, es sei „eindeutig“, dass der Mensch Atmosphäre, Ozeane und Land erwärmt hat.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=78">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>15</span></div>
+</section>
+<section class="pg card" id="k12" style="--bg:#f8bd8c">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Klima &amp; Energie</span><span class="num">13 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l5 3V10l5 3V10l5 3V4h3v17z"/><path d="M7 17h2M12 17h2M17 17h1"/></svg>
+    <h2>Mehr Kohle, wieder Atomkraft, wieder Gas aus Russland.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Kohlekraftwerke sollen weiterlaufen, es sollen sogar mehr werden. Alte Atomkraftwerke sollen wieder angeschaltet werden. Die Gasleitung Nord Stream aus Russland soll wieder benutzt werden. Neue Windräder und Solarfelder auf Feldern und in Wäldern sollen sofort gestoppt werden.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Mehr Kohle bedeutet mehr CO₂ und schmutzigere Luft. Und Deutschland würde wieder abhängig von Gas aus Russland – dem Land, das die Ukraine angegriffen hat.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 39, 41</span></div>
+    <div class="quote"><p>Die verbliebene und noch intakte Leitung von <mark>Nord Stream 2</mark> (Strang B) soll so schnell wie möglich in Betrieb genommen werden.</p><span class="gap">[…]</span><p>Den geplanten Ausstieg aus der Braunkohleverstromung wird es mit der AfD nicht geben. Neben dem kurzfristig notwendigen <mark>Ausbau von Kohlekraftwerken</mark> planen wir den <mark>Wiedereinstieg in die Kernenergie</mark>.</p><span class="gap">[…]</span><p>Wir werden die großflächigen Naturzerstörungen durch Windkraft- und Photovoltaikanlagen in Wäldern, Feldern und auf Ackerflächen <mark>sofort beenden</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=40">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>16</span></div>
+</section>
+<section class="pg card" id="k13" style="--bg:#f8bd8c">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Klima &amp; Energie</span><span class="num">14 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11v10M9.5 21h5"/><circle cx="12" cy="9.5" r="1.3"/><path d="M12 8.2V2.5M13.1 10.2l5 2.9M10.9 10.2l-5 2.9"/></svg>
+    <h2>Keine neuen Windräder mehr.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Windräder und Solaranlagen machen Strom ohne Abgase, die das Klima aufheizen. Die AfD will keine neuen Windräder mehr bauen. Sie schreibt, Windkraft schade Tieren mehr als jede andere Energie. Auch Solaranlagen auf Feldern lehnt sie ab.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Der Strom käme dann mehr aus Kohle und Gas. Das heizt das Klima weiter auf – mit Folgen, die du in deinem Leben noch spüren wirst: mehr Hitze, Dürre und Unwetter.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 80</span></div>
+    <div class="quote"><p>Keine andere Energieform fordert einen solch hohen <mark>Blutzoll</mark> in der Tierwelt wie die Windkraftindustrie.</p><span class="gap">[…]</span><p>Deshalb <mark>lehnen wir den weiteren Ausbau der Windenergie ab</mark>.</p></div>
+    <div class="note"><b>Hintergrund:</b> Laut Naturschutzbund NABU sterben in Deutschland an Glasscheiben geschätzt bis zu 100 Millionen Vögel pro Jahr – an Windrädern sind es nach Schätzungen rund 100.000.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=81">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>17</span></div>
+</section>
+<section class="pg card" id="k14" style="--bg:#a8b6e6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Europa &amp; Welt</span><span class="num">15 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.8-1.2M12 15v2"/></svg>
+    <h2>Die Strafen gegen Russland sollen sofort aufhören.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Weil Russland 2022 die Ukraine überfallen hat, haben Deutschland und die EU Russland bestraft – zum Beispiel mit Handelsverboten. Das nennt man Sanktionen. Die AfD will sie sofort aufheben, damit wieder billiges Gas aus Russland kommt.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Für Russland hätte der Angriffskrieg dann weniger Folgen. Deutschland würde dabei gegen die gemeinsame Linie seiner Partner in Europa handeln.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 92</span></div>
+    <div class="quote"><p>Zur Wiederherstellung des ungestörten Handels mit Russland gehören die <mark>sofortige Aufhebung der Wirtschaftssanktionen gegen Russland</mark> sowie die Instandsetzung der Nord Stream-Leitungen.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=93">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>18</span></div>
+</section>
+<section class="pg card" id="k15" style="--bg:#a8b6e6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Europa &amp; Welt</span><span class="num">16 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><g fill="currentColor" stroke="none"><circle cx="12.00" cy="4.50" r="1.1"/><circle cx="15.75" cy="5.50" r="1.1"/><circle cx="18.50" cy="8.25" r="1.1"/><circle cx="19.50" cy="12.00" r="1.1"/><circle cx="18.50" cy="15.75" r="1.1"/><circle cx="15.75" cy="18.50" r="1.1"/><circle cx="12.00" cy="19.50" r="1.1"/><circle cx="8.25" cy="18.50" r="1.1"/><circle cx="5.50" cy="15.75" r="1.1"/><circle cx="4.50" cy="12.00" r="1.1"/><circle cx="5.50" cy="8.25" r="1.1"/><circle cx="8.25" cy="5.50" r="1.1"/></g></svg>
+    <h2>Die EU, wie wir sie kennen, soll es nicht mehr geben.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will die Europäische Union durch einen neuen, viel lockereren „Bund europäischer Nationen“ ersetzen. Zusammenarbeiten soll man nur noch bei vier Dingen: Handel, Außengrenzen, Verteidigung und Kultur. Alles andere entscheidet jedes Land wieder allein.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Heute regelt die EU zum Beispiel das Austauschprogramm Erasmus für Schüler und Studierende, dass Handy-Roaming im EU-Urlaub nichts extra kostet und viele Regeln zum Verbraucherschutz. Diese Dinge gehören nicht zu den vier Bereichen der AfD.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 140</span></div>
+    <div class="quote"><p>Daher streben wir einen <mark>„Bund europäischer Nationen“</mark> an, eine neu zu gründende europäische Wirtschafts- und Interessengemeinschaft, in der die Souveränität der Mitgliedstaaten gewahrt ist und nur dort zusammengearbeitet wird, wo echte gemeinsame Interessen bestehen. <mark>Alle anderen Bereiche gehen zurück in die Zuständigkeit der Nationalstaaten.</mark></p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=141">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>19</span></div>
+</section>
+<section class="pg card" id="k16" style="--bg:#c9b0f0">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Demokratie</span><span class="num">17 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>
+    <h2>Den Verfassungsschutz umbauen – der die AfD selbst beobachtet.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Der Verfassungsschutz ist eine Behörde. Sie passt auf, dass niemand unsere Demokratie abschaffen will – zum Beispiel Extremisten. Die AfD behauptet, er schütze nur noch die Regierung, und will ihn grundsätzlich umbauen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Kann eine Partei die Behörde umbauen, die sie selbst beobachtet, wird es schwerer, Gefahren für die Demokratie früh zu erkennen. Das betrifft alle – auch dich.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 138</span></div>
+    <div class="quote"><p>Der behördlich organisierte Verfassungsschutz ist <mark>zum Regierungsschutz degeneriert</mark> und wird in seiner jetzigen Form seinen ursprünglichen Aufgaben nicht mehr gerecht. Er ist <mark>grundsätzlich zu reformieren</mark>.</p></div>
+    <div class="note"><b>Hintergrund:</b> Der Verfassungsschutz beobachtet die AfD als rechtsextremistischen Verdachtsfall. Das Oberverwaltungsgericht Münster hat das im Mai 2024 bestätigt.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=139">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>20</span></div>
+</section>
+<section class="pg card" id="k17" style="--bg:#c9b0f0">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Demokratie</span><span class="num">18 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v9H4zM9 14.5h6M8 11V4h8v7M10 7.5l1.5 1.5 3-3"/></svg>
+    <h2>Volksabstimmungen wie in der Schweiz.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute entscheidet über Bundesgesetze der Bundestag. Die AfD will, dass alle Wahlberechtigten direkt über Gesetze abstimmen können – wie in der Schweiz. Ohne Volksabstimmung soll auch das Grundgesetz nicht mehr geändert werden dürfen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Ab 18 könntest du öfter selbst über Gesetze abstimmen. Als „Lehre“ nennt die AfD dabei ausdrücklich den Brexit – eine Volksabstimmung, nach der Großbritannien die EU verlassen hat.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 130</span></div>
+    <div class="quote"><p>Wir fordern Volksentscheide <mark>nach Schweizer Vorbild</mark> auch für Deutschland.</p><span class="gap">[…]</span><p>Das ist die Lehre aus der Wiedervereinigung, aus der Ablehnung des „EU-Verfassungsvertrags“ durch das französische und das niederländische Volk und der Entscheidung der Bürger des Vereinigten Königreichs, <mark>aus der Europäischen Union auszutreten</mark>.</p><span class="gap">[…]</span><p>Ohne Zustimmung des Volkes darf das Grundgesetz nicht geändert und kein bedeutsamer völkerrechtlicher Vertrag geschlossen werden.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=131">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>21</span></div>
+</section>
+<section class="pg card" id="k18" style="--bg:#f2a6a2">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Jugend &amp; Schule</span><span class="num">19 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M8 20h8M5 7h14M12 4.5 12 7"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg>
+    <h2>Schon 12-Jährige sollen vor Gericht bestraft werden können.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute kann man in Deutschland erst ab 14 Jahren für eine Straftat bestraft werden. Die AfD will das auf 12 Jahre senken. Und wer 18 ist, soll sofort wie ein Erwachsener behandelt werden.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Wenn du 12 bist, geht es hier genau um dich: Du könntest vor ein Jugendgericht kommen. Heute gibt es in diesem Alter stattdessen Hilfe vom Jugendamt.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 118</span></div>
+    <div class="quote"><p><mark>Herabsetzung der Strafmündigkeit auf 12 Jahre</mark></p><span class="gap">[…]</span><p>Anwendbarkeit des Jugendstrafrechts <mark>nur noch auf Jugendliche bis zur Vollendung des 18. Lebensjahrs</mark></p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=119">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>22</span></div>
+</section>
+<section class="pg card" id="k19" style="--bg:#f2a6a2">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Jugend &amp; Schule</span><span class="num">20 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg>
+    <h2>Die Wehrpflicht soll zurückkommen.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Bis 2011 mussten junge Männer in Deutschland zur Bundeswehr – oder einen Ersatzdienst machen, zum Beispiel im Krankenhaus. Die AfD will diese Pflicht wieder einführen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Bist du ein Junge, müsstest du nach der Schule wahrscheinlich Wehrdienst oder Ersatzdienst leisten. Nach dem alten Gesetz waren nur Männer betroffen.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 88</span></div>
+    <div class="quote"><p>Daher wollen wir die <mark>Wehrpflicht wieder einsetzen</mark>. Diese beinhaltet gemäß aktueller Gesetzeslage auch den Ersatzdienst.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=89">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>23</span></div>
+</section>
+<section class="pg card" id="k20" style="--bg:#f2a6a2">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Jugend &amp; Schule</span><span class="num">21 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="1.6"/><path d="M5 8l7 1.5L19 8M12 9.5V14l-3.5 6.5M12 14l3.5 6.5"/></svg>
+    <h2>Kinder mit Behinderung sollen wieder eher auf eigene Schulen.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Heute lernen viele Kinder mit und ohne Behinderung zusammen in einer Klasse. Das heißt Inklusion. Die AfD will, dass Kinder, die besondere Förderung brauchen, normalerweise wieder auf eine Förderschule gehen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Ein Kind aus deiner Klasse, das zum Beispiel im Rollstuhl sitzt oder Lernschwierigkeiten hat, würde dann wahrscheinlich auf eine andere Schule gehen – getrennt von dir.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 159, 160</span></div>
+    <div class="quote"><p>darf aber Schüler und Lehrer nicht überfordern und die Mitschüler nicht am Lernfortschritt hindern.</p><span class="gap">[…]</span><p>Die Förderschule sollte <mark>wieder zum Regelfall</mark> für Schüler mit sonderpädagogischem Förderbedarf werden.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=160">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>24</span></div>
+</section>
+<section class="pg card" id="k21" style="--bg:#f2a6a2">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Jugend &amp; Schule</span><span class="num">22 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5.5C13.3 4.3 12.4 4 11.2 4 9.4 4 8.3 5 8.3 6.4c0 3.4 7.4 3.1 7.4 7 0 1.3-.9 2.3-2.4 2.6M10 18.5c.7 1.2 1.6 1.5 2.8 1.5 1.8 0 2.9-1 2.9-2.4 0-3.4-7.4-3.1-7.4-7 0-1.3.9-2.3 2.4-2.6"/></svg>
+    <h2>Keine extra Kinderrechte im Grundgesetz.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Viele wollen die Rechte von Kindern extra ins Grundgesetz schreiben, das wichtigste Gesetz in Deutschland. Die AfD ist dagegen. Sie findet sogar: Wenn Kinder in der Schule über ihre Rechte aufgeklärt werden, werden sie gegen ihre Eltern „ausgespielt“.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Es geht um deine Rechte, zum Beispiel, gehört zu werden, wenn etwas über dich entschieden wird. Die AfD möchte stattdessen, dass die Rechte deiner Eltern Vorrang haben.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 145, 146</span></div>
+    <div class="quote"><p>Durch Trans-Gender-Hype, Frühsexualisierung und ein als Kinderrechte-Aufklärung getarntes <mark>Ausspielen der Jugendlichen und Kinder gegen ihre Eltern</mark> wird der Zusammenhalt in den Familien gefährdet.</p><span class="gap">[…]</span><p>Kinderrechte sollen <mark>nicht ins Grundgesetz aufgenommen</mark> werden, da Kinder bereits Träger aller Grundrechte sind. Letztlich stellen „Kinderrechte“ auch Durchgriffsrechte des Staates gegen die Erziehungsrechte der Eltern dar.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=146">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>25</span></div>
+</section>
+<section class="pg card long" id="k22" style="--bg:#eaa7d6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Frauen</span><span class="num">23 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-4.5h4.5V11H17V6.5h4"/><path d="M3 20h18"/></svg>
+    <h2>Frauenquote und Gleichstellungsgesetze sollen weg.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Damit Frauen im Beruf die gleichen Chancen haben, gibt es Regeln – zum Beispiel, dass in den Chefetagen großer Firmen auch Frauen sitzen müssen. Die AfD nennt solche Quoten „willkürlich“ und will die Gesetze dafür aufheben. An Hochschulen sollen außerdem die Gleichstellungsbeauftragten abgeschafft werden: Das sind die Ansprechpersonen, wenn jemand wegen des Geschlechts benachteiligt wird.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Wirst du später im Studium oder im Job als Frau unfair behandelt, gäbe es weniger Regeln, die dich schützen – und weniger Menschen, deren Aufgabe es ist, dir zu helfen.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 133, 163</span></div>
+    <div class="quote"><p>Jedoch kann es in einem freiheitlichen Rechtsstaat niemals legitimes Ziel staatlichen Handelns sein, in willkürlich abgegrenzten gesellschaftlichen Teilbereichen eine ebenso willkürlich festgesetzte „<mark>Geschlechterquote</mark>“ zu erzwingen.</p><span class="gap">[…]</span><p>Gesetze, die solches vorschreiben, sind verfassungswidrig und abzulehnen. Die AfD wird sich im Deutschen Bundestag <mark>für ihre Aufhebung einsetzen</mark>.</p><span class="gap">[…]</span><p><mark>Gleichstellungsbeauftragte sind abzuschaffen</mark>.</p></div>
+    <div class="note"><b>Hintergrund:</b> Im Grundgesetz (Artikel 3) steht: „Der Staat fördert die tatsächliche Durchsetzung der Gleichberechtigung von Frauen und Männern und wirkt auf die Beseitigung bestehender Nachteile hin.“</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=134">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>26</span></div>
+</section>
+<section class="pg card" id="k23" style="--bg:#eaa7d6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Frauen</span><span class="num">24 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M12 17.2s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.8-3 3.8z"/></svg>
+    <h2>Geld fürs Zuhausebleiben – statt mehr Kita-Plätze.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will Eltern ein „Betreuungsgehalt“ zahlen, wenn sie ihr Kind bis zum 3. Geburtstag selbst zu Hause betreuen. Ihr Ziel: Eine Familie soll von einem einzigen Gehalt leben können. Die AfD schreibt selbst, dass dann weniger Kita-Plätze gebraucht werden.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Das klingt erst mal nach mehr Geld. Aber in Deutschland bleiben meistens die Mütter zu Hause. Wer jahrelang nicht im Beruf ist, verdient danach oft weniger und bekommt später weniger Rente.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 147, 148, 152</span></div>
+    <div class="quote"><p>Familien sollten idealerweise <mark>von einem Gehalt leben</mark> können und <mark>nicht auf eine Doppelberufstätigkeit angewiesen</mark> sein.</p><span class="gap">[…]</span><p>Das Betreuungsgehalt für Eltern bzw. Großeltern soll etwa dem durchschnittlichen Nettolohn vor Geburt des ersten Kindes entsprechen.</p><span class="gap">[…]</span><p>Der bestehende Fachkräftemangel kann vor allem durch das von uns geforderte Betreuungsgehalt reduziert werden, das die <mark>Nachfrage nach Kita-Plätzen deutlich senken</mark> wird.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=148">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>27</span></div>
+</section>
+<section class="pg card" id="k24" style="--bg:#eaa7d6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Frauen</span><span class="num">25 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9l-4.5 3.5v-3.5H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z"/><path d="M12 8.5v5M9.8 9.7l4.4 2.6M14.2 9.7l-4.4 2.6"/></svg>
+    <h2>Gendern soll in Ämtern verboten werden.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Gendern heißt: so schreiben oder sprechen, dass ausdrücklich alle gemeint sind – zum Beispiel mit Sternchen wie bei „Lehrer*innen“. Die AfD nennt das „ideologische Verrenkungen“. In Behörden und anderen öffentlichen Einrichtungen soll es verboten werden.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Arbeitest du später bei einer Stadt oder einer anderen staatlichen Stelle, dürftest du in offiziellen Texten nicht gendern – auch wenn du es willst.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 172</span></div>
+    <div class="quote"><p><mark>Ideologische Verrenkungen</mark> wie die angeblich gendergerechte Sprache haben dagegen in Deutschland nichts verloren; ihr Gebrauch soll in öffentlichen Einrichtungen und staatlichen Stellen zur Wahrung einer ideologiefreien Verständigung <mark>untersagt werden</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=173">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>28</span></div>
+</section>
+<section class="pg card" id="k25" style="--bg:#eaa7d6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Frauen</span><span class="num">26 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v5a4 4 0 0 0 8 0V3"/><path d="M9 12v2a5 5 0 0 0 10 0v-1"/><circle cx="19" cy="10.5" r="2"/></svg>
+    <h2>Schwangere sollen bei der Beratung Ultraschallbilder gezeigt bekommen.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Wer schwanger ist und überlegt, das Kind nicht zu bekommen, muss vorher zu einer Pflicht-Beratung. Die AfD will, dass dort Ultraschallbilder des Kindes gezeigt werden. Die Beratung soll dem „Schutz des ungeborenen Lebens“ dienen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Solltest du später einmal ungewollt schwanger werden, würde dich die Pflicht-Beratung stärker in Richtung „Kind bekommen“ lenken – statt dich neutral zu unterstützen.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 150</span></div>
+    <div class="quote"><p>Während der Schwangerschaftskonfliktberatung sollen den Müttern <mark>Ultraschallaufnahmen des Kindes gezeigt</mark> werden, damit sie sich über den Entwicklungsstand des Kindes im Klaren sind.</p><span class="gap">[…]</span><p>Wir lehnen alle Bestrebungen ab, <mark>Abtreibungen zu einem Menschenrecht zu erklären</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=151">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>29</span></div>
+</section>
+<section class="pg card" id="k26" style="--bg:#a6e0c8">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Queer</span><span class="num">27 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5M14 14.3c.8-.5 1.6-.8 2.5-.8 2.3 0 4.1 1.7 4.6 4.5"/></svg>
+    <h2>Familie heißt für die AfD: Vater, Mutter, Kinder.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Im Programm steht: Die Familie besteht aus Vater, Mutter und Kindern. Familien mit zwei Mamas oder zwei Papas kommen in dieser Beschreibung nicht vor. Die AfD will außerdem, dass Kinder in der Schule etwas über Ehe und Familienzusammenhalt lernen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Hast du zwei Mütter oder zwei Väter, ist deine Familie in diesem Bild nicht gemeint.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 144</span></div>
+    <div class="quote"><p>Die Familie, bestehend aus <mark>Vater, Mutter und Kindern</mark>, ist die Keimzelle der Gesellschaft.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=145">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>30</span></div>
+</section>
+<section class="pg card" id="k27" style="--bg:#a6e0c8">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Queer</span><span class="num">28 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4.5A1.5 1.5 0 0 1 6.5 3h11A1.5 1.5 0 0 1 19 4.5V21M3 21h18"/><path d="M15 12.5v.01"/></svg>
+    <h2>Weniger Schutz vor Diskriminierung.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>In Deutschland gibt es ein Gesetz gegen Benachteiligung, das AGG. Es verbietet zum Beispiel, dass dir jemand eine Wohnung oder einen Job verweigert, weil du schwul oder lesbisch bist – oder eine Frau, Schwarz oder behindert. Die AfD lehnt solche „Antidiskriminierungsgesetze“ ab. Jeder soll frei entscheiden dürfen, mit wem er Verträge macht.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Will dir später ein Vermieter keine Wohnung geben, weil du schwul oder lesbisch bist, könntest du dich ohne solche Gesetze kaum dagegen wehren.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 133</span></div>
+    <div class="quote"><p>Deshalb lehnen wir sog. „<mark>Antidiskriminierungsgesetze</mark>“ ab. Zentraler Grundwert einer freiheitlichen Zivilrechtsordnung ist die Vertragsabschlussfreiheit, also die Freiheit jedes Einzelnen, selbst darüber zu entscheiden, <mark>ob er mit anderen Bürgern in rechtliche Beziehungen treten will oder nicht</mark>.</p></div>
+    <div class="note"><b>Hintergrund:</b> Die Wörter „homosexuell“, „schwul“ oder „lesbisch“ kommen im ganzen Wahlprogramm kein einziges Mal vor. Was die AfD für queere Menschen plant, steckt in anderen Forderungen – wie dieser.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=134">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>31</span></div>
+</section>
+<section class="pg card" id="k28" style="--bg:#a6e0c8">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Queer</span><span class="num">29 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></svg>
+    <h2>Lernen, dass es verschiedene Arten zu lieben gibt? Für die AfD „Indoktrination“.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>In vielen Schulen lernt man: Manche Jungen lieben Jungen, manche Mädchen lieben Mädchen – und das ist okay. Fachleute nennen das „Sexualpädagogik der Vielfalt“. Die AfD schreibt, sie würde Kinder „verunsichern“ und in ihrer Entwicklung stören. Staatliches Geld für das, was sie „Frühsexualisierung“ und „Genderideologie“ nennt, soll gestrichen werden.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Bist du schwul, lesbisch oder dir noch unsicher, würdest du in der Schule wahrscheinlich weniger darüber hören – und seltener erfahren, dass das ganz normal ist.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 151, 152</span></div>
+    <div class="quote"><p>Es darf keine Indoktrination von Kindern und Jugendlichen durch Trans-Kult, Frühsexualisierung und Genderideologie geben. <mark>Jede staatliche Förderung dafür muss eingestellt werden</mark>.</p><span class="gap">[…]</span><p>Die „Sexualpädagogik der Vielfalt“ versucht, Kinder in Bezug auf ihre sexuelle Identität <mark>zu verunsichern</mark> und Geschlechterrollen aufzulösen. Sie werden dadurch <mark>massiv in ihrer Entwicklung gestört</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=152">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>32</span></div>
+</section>
+<section class="pg card" id="k29" style="--bg:#a6e0c8">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Queer</span><span class="num">30 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg>
+    <h2>Das Selbstbestimmungsgesetz soll komplett weg.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Seit November 2024 können trans, inter und nicht-binäre Menschen ihren Vornamen und ihr Geschlecht im Ausweis beim Standesamt ändern lassen – ohne Gericht und ohne Gutachten. Die AfD will dieses Gesetz „vollumfänglich“ zurücknehmen. Für sie gibt es nur zwei Geschlechter.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Bist du trans oder nicht-binär, wäre der einfache Weg zum richtigen Namen im Ausweis wieder weg. Was stattdessen gelten soll, sagt die AfD nicht. Vor dem neuen Gesetz brauchte man dafür ein Gerichtsverfahren und zwei Gutachten.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 151</span></div>
+    <div class="quote"><p>Das Selbstbestimmungsgesetz, welches am 01. November 2024 das Transsexuellengesetz von 1980 abgelöst hat, ist <mark>vollumfänglich zurückzunehmen</mark>.</p><span class="gap">[…]</span><p>Die Realität der <mark>Zweigeschlechtlichkeit</mark> muss wieder anerkannt werden, auch wenn das Geschlecht bei einer verschwindend geringen Anzahl von Menschen nicht eindeutig zugeordnet werden kann.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=152">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>33</span></div>
+</section>
+<section class="pg card" id="k30" style="--bg:#a6e0c8">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Queer</span><span class="num">31 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.6" y="8.5" width="18.8" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M8.5 8.5l7 7"/></svg>
+    <h2>Trans-Jugendliche sollen bis 18 keine Behandlung bekommen.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Manche Jugendliche spüren: Ich bin nicht das Geschlecht, das bei meiner Geburt eingetragen wurde. Man sagt dann, sie sind trans. Die AfD will Medikamente, die die Pubertät pausieren, verbieten. Behandlungen soll es erst ab 18 geben. Sie spricht von einem „Trans-Kult“.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Bist du trans, müsstest du bis 18 warten – auch wenn deine Ärztinnen, Ärzte und Eltern eine Behandlung für richtig halten.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 30, 150, 151</span></div>
+    <div class="quote"><p>Deshalb werden wir <mark>Pubertätsblocker</mark> und nicht medizinisch indizierte Eingriffe zur Änderung des Geschlechts <mark>verbieten</mark>.</p><span class="gap">[…]</span><p>Kinder und Jugendliche werden durch einen <mark>Trans-Kult</mark> in Kita, Schule, Medien, im Internet und durch Gleichaltrige manipuliert.</p><span class="gap">[…]</span><p>Die Behandlung hinsichtlich einer Geschlechtsumwandlung darf nur unter strenger ärztlicher Betreuung und <mark>erst ab Volljährigkeit</mark> stattfinden.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=31">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>34</span></div>
+</section>
+<section class="pg card" id="k31" style="--bg:#e6d3b3">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Religion</span><span class="num">32 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5M12 11.5v.01"/></svg>
+    <h2>Kein Kopftuch mehr in der Schule.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will verbieten, in Schulen und anderen öffentlichen Gebäuden ein Kopftuch zu tragen. Burka und Niqab (Gesichtsschleier) sollen überall in der Öffentlichkeit verboten werden.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Trägst du als Muslimin ein Kopftuch, dürftest du das in der Schule nicht mehr. Das Programm unterscheidet nicht zwischen Lehrerinnen und Schülerinnen.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 125</span></div>
+    <div class="quote"><p>Wir fordern ein <mark>Kopftuchverbot</mark> in öffentlichen Einrichtungen und <mark>insbesondere in Schulen</mark> nach dem Vorbild anderer europäischer Länder.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=126">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>35</span></div>
+</section>
+<section class="pg card" id="k32" style="--bg:#e6d3b3">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Religion</span><span class="num">33 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7a7 7 0 0 1 14 0v7M3 20h18M12 6V3.5M10 20v-4a2 2 0 0 1 4 0v4"/></svg>
+    <h2>Keine Minarette, kein Gebetsruf.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Ein Minarett ist der Turm einer Moschee. Der Muezzinruf ist der Gebetsruf – so ähnlich wie bei Kirchen die Glocken. Die AfD will beides verbieten. Ihre Überschrift dazu: Sie will sich der „weiteren Ausbreitung des Islam“ entgegenstellen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Bist du Muslim oder Muslima, würden für deine Religion strengere Regeln gelten als für Christen. Im Grundgesetz steht aber: Jede Religion darf frei ausgeübt werden.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 5, 124</span></div>
+    <div class="quote"><p>Einer weiteren <mark>Ausbreitung des Islam</mark> treten wir entgegen</p><span class="gap">[…]</span><p>Der Bau von <mark>Minaretten</mark> und der <mark>Muezzinruf</mark> sind <mark>zu untersagen</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=6">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>36</span></div>
+</section>
+<section class="pg card" id="k33" style="--bg:#e6d3b3">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Religion</span><span class="num">34 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20l2-4M16 20l-2-4M7 8.5h6M7 11.5h4"/></svg>
+    <h2>Kein Islamunterricht in der Schule.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>In vielen Schulen gibt es Religionsunterricht: evangelisch, katholisch – und an manchen Schulen auch islamisch. Die AfD lehnt Islamunterricht ab. Muslimische Kinder sollen außerdem keine Ausnahmen bekommen, zum Beispiel beim Schwimmunterricht.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Christliche Kinder hätten weiter ihren Religionsunterricht – muslimische Kinder nicht.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 162</span></div>
+    <div class="quote"><p>Muslimischen Schülern dürfen <mark>keine Sonderrechte</mark> aufgrund ihres Glaubens wie z. B. die Befreiung vom Schwimm- und Sportunterricht gewährt werden.</p><span class="gap">[…]</span><p><mark>Den Islamunterricht lehnt die AfD ab</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=163">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>37</span></div>
+</section>
+<section class="pg card" id="k34" style="--bg:#d4e57a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Gesundheit</span><span class="num">35 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.5l5 5-8 8-5-5z"/><path d="M16 3l5 5M18.5 5.5 16 8M5.5 18.5 3 21M8 11l1.5 1.5M10.5 8.5 12 10"/></svg>
+    <h2>Die Masern-Impfpflicht für Kinder soll weg.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Seit 2020 müssen Kinder gegen Masern geimpft sein, bevor sie in die Kita oder Schule gehen. Die AfD will diese Pflicht streichen. Sie ist gegen jede Impfpflicht.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Masern sind sehr ansteckend. Sind weniger Kinder geimpft, können sich Masern in deiner Klasse leichter ausbreiten – gefährlich vor allem für Babys und kranke Kinder, die selbst noch nicht geimpft werden können.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 32</span></div>
+    <div class="quote"><p>Daher setzen wir uns <mark>gegen jede Form von Impfpflicht</mark> oder Impfnötigung ein.</p><span class="gap">[…]</span><p>Die faktische <mark>Masern-Impfpflicht für Kinder</mark> und Lehrpersonal wollen wir daher streichen.</p></div>
+    <div class="note"><b>Hintergrund:</b> Masern gehören zu den ansteckendsten Krankheiten überhaupt. Sie können zu schweren Folgen wie Lungen- oder Gehirnentzündung führen.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=33">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>38</span></div>
+</section>
+<section class="pg card" id="k35" style="--bg:#d4e57a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Gesundheit</span><span class="num">36 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15z"/><path d="M5 19 14 10"/></svg>
+    <h2>Kiffen soll für Erwachsene wieder verboten werden.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Seit April 2024 dürfen Erwachsene in Deutschland Cannabis besitzen und in kleinen Mengen selbst anbauen. Für Jugendliche unter 18 bleibt es verboten. Die AfD will die Freigabe sofort zurücknehmen – nur als Medizin soll es erlaubt bleiben.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Für dich ändert sich erst mal nichts, denn unter 18 ist Cannabis sowieso verboten. Erwachsene, die kiffen, könnten sich aber wieder strafbar machen.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 31</span></div>
+    <div class="quote"><p>Die Freigabe des Cannabiskonsums außerhalb bestimmter medizinischer Indikationen halten wir für einen <mark>Fehler, der umgehend korrigiert werden muss</mark>.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=32">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>39</span></div>
+</section>
+<section class="pg card" id="k36" style="--bg:#d4e57a">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Gesundheit</span><span class="num">37 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></svg>
+    <h2>Notfalls raus aus der Weltgesundheitsorganisation.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Die WHO ist die Gesundheits-Organisation der Vereinten Nationen. Sie hilft zum Beispiel, Seuchen zu bekämpfen und Impfstoffe weltweit zu verteilen. Die AfD will, dass die WHO anders bezahlt wird. Klappt das nicht, soll Deutschland austreten.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Bei der nächsten Pandemie wäre Deutschland nicht mehr Teil der weltweiten Zusammenarbeit gegen die Krankheit.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 29</span></div>
+    <div class="quote"><p>Sollte diese Reform nicht möglich sein, sprechen wir uns für einen <mark>Austritt Deutschlands aus der WHO</mark> aus.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=30">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>40</span></div>
+</section>
+<section class="pg card" id="k37" style="--bg:#4fb2e6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Medien &amp; Kultur</span><span class="num">38 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 3l4 4 4-4"/></svg>
+    <h2>Kein Rundfunkbeitrag mehr – und ARD &amp; ZDF stark verkleinert.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Die AfD will den Rundfunkbeitrag abschaffen. Der öffentlich-rechtliche Rundfunk (ARD, ZDF, Deutschlandfunk) soll stark verkleinert werden. Sie wirft ihm „Manipulation“ vor.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Deine Familie würde rund 18 € im Monat sparen. Aber ob es Sendungen wie logo!, die Sendung mit der Maus oder die Tagesschau so noch gibt, wäre unsicher. Übrig bleiben soll nur eine „Grundversorgung“.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 36, 174</span></div>
+    <div class="quote"><p>So sind die Grunderwerbsteuer für Selbstnutzer, die Grundsteuer und der <mark>Rundfunkbeitrag (GEZ) aufzuheben</mark></p><span class="gap">[…]</span><p>Der strukturell, personell und finanziell eng mit den etablierten Parteien vernetzte Apparat nutzt diese Macht entgegen den Anforderungen des Medienstaatsvertrags gezielt zur Meinungsmache bis hin zur <mark>Manipulation</mark>.</p><span class="gap">[…]</span><p>Er muss grundlegend reformiert, <mark>verschlankt</mark> und entideologisiert werden.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=37">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>41</span></div>
+</section>
+<section class="pg card" id="k38" style="--bg:#4fb2e6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Medien &amp; Kultur</span><span class="num">39 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M10.5 18.5h3"/></svg>
+    <h2>Weniger Regeln gegen Hass und Lügen im Netz.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>Es gibt Gesetze, die Plattformen wie TikTok oder Instagram verpflichten, strafbare Hass-Posts schnell zu löschen. Und es gibt Faktenchecker, die prüfen, ob Behauptungen im Netz stimmen. Die AfD nennt das „Zensur“. Sie will solche Regeln abschaffen, und Faktenchecker sollen kein Geld vom Staat bekommen.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>In deinem Feed könnten mehr Hass-Kommentare und Falschmeldungen stehen bleiben – und es wäre schwerer herauszufinden, was stimmt.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 131</span></div>
+    <div class="quote"><p>Staatliche Zensurvorschriften und staatlich aufgezwungene Abkommen mit privaten Unternehmen, die Zensurmaßnahmen durchführen, werden wir <mark>umgehend abschaffen</mark>.</p><span class="gap">[…]</span><p>Selbst ernannte „Faktenprüfer“ und Meinungswächter dürfen <mark>keine staatliche Finanzierung</mark> erhalten.</p></div>
+    
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=132">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>42</span></div>
+</section>
+<section class="pg card long" id="k39" style="--bg:#4fb2e6">
+  <div class="panel">
+    <div class="ptop"><span class="pill">Medien &amp; Kultur</span><span class="num">40 / 40</span></div>
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21V11h6v10M7 21h10M12 11V9M12 7.5c-1.2-1-1.2-2.5 0-4 1.2 1.5 1.2 3 0 4z"/></svg>
+    <h2>Nicht mehr so viel an die dunklen Zeiten erinnern.</h2>
+  </div>
+  <div class="two">
+    <div class="box simple"><h5>Was will die AfD?</h5><p>In Deutschland wird viel an die Verbrechen der Nazi-Zeit erinnert – in der Schule, mit Gedenktagen und Denkmälern. Damit so etwas nie wieder passiert. Die AfD schreibt, die Erinnerung dürfe sich nicht nur auf die „Tiefpunkte“ konzentrieren. Sie ist auch gegen das Umbenennen von Straßen und gegen die pauschale Rückgabe von Gegenständen aus der Kolonialzeit.</p></div>
+    <div class="box you"><h5>Was heißt das für dich?</h5><p>Im Geschichtsunterricht und an Gedenktagen könnte es weniger um die Verbrechen der Vergangenheit gehen – und mehr um Stolz auf die Nation.</p></div>
+  </div>
+  <div class="back">
+    <div class="btop"><span class="flip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Aufgedeckt: So steht’s im Programm</span><span class="pill grey">S. 171</span></div>
+    <div class="quote"><p>Die deutsche Geschichte ist in ihrer Gänze zu würdigen. Die offizielle Erinnerungskultur darf sich nicht nur auf die <mark>Tiefpunkte</mark> unserer Geschichte konzentrieren, sie muss auch die Höhepunkte im Blick haben. Ein Volk ohne <mark>Nationalbewusstsein</mark> kann auf die Dauer nicht bestehen.</p><span class="gap">[…]</span><p>Wir wenden uns gegen die zunehmend aggressiven Versuche einer ideologisch geprägten, moralisierenden Umdeutung der Geschichte, die sich an der Schleifung von Denkmälern und <mark>Umbenennung von Straßen</mark> festmacht.</p></div>
+    <div class="note"><b>Hintergrund:</b> Der AfD-Politiker Björn Höcke nannte das Holocaust-Mahnmal in Berlin 2017 ein „Denkmal der Schande“ und forderte eine „erinnerungspolitische Wende um 180 Grad“.</div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf#page=172">Im Original prüfen ↗</a></div>
+  </div>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>43</span></div>
+</section>
+<section class="pg end">
+  <span class="kicker">Zum Weiterdenken</span>
+  <h2 class="big">Und jetzt?</h2>
+  <div class="qs">
+    <div class="q"><b>1</b><p>Welche Forderung hat dich am meisten überrascht? Warum?</p></div>
+    <div class="q"><b>2</b><p>Sucht euch eine Seite aus: Wen in eurer Klasse, Familie oder Nachbarschaft würde diese Forderung betreffen?</p></div>
+    <div class="q"><b>3</b><p>Lest das Zitat laut vor. Hättet ihr es ohne die Erklärung genauso verstanden?</p></div>
+    <div class="q"><b>4</b><p>Vergleicht eine Forderung mit dem, was eine andere Partei zum selben Thema schreibt.</p></div>
+  </div>
+  <div class="cols3">
+    <div class="box"><h4>Steht das wirklich so drin?</h4><p>Ja. Jedes Zitat ist <b>wörtlich</b> aus dem „Programm der Alternative für Deutschland für die Wahl zum 21. Deutschen Bundestag“. Die AfD hat es am 11. und 12. Januar 2025 in Riesa beschlossen. Bei jedem Zitat steht die Seitenzahl.</p></div>
+    <div class="box"><h4>Was ist von uns?</h4><p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Übersetzung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden.</p></div>
+    <div class="box"><h4>Selbst nachlesen</h4><p><a href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf">Das ganze Wahlprogramm (PDF, afd.de) ↗</a></p><p><a href="https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/">Die AfD erklärt von der Bundeszentrale für politische Bildung ↗</a></p><p><a href="https://afd-einfach-erklaert.vercel.app">Alle Karten online: afd-einfach-erklaert.vercel.app ↗</a></p></div>
+  </div>
+  <p class="small">Dieses Heft ist eine kritische Einordnung und kein Angebot der AfD. Weitergeben, ausdrucken und im Unterricht verwenden ausdrücklich erwünscht.</p>
+  <div class="foot"><a href="https://afd-einfach-erklaert.vercel.app">afd-einfach-erklaert.vercel.app</a><span>44</span></div>
+</section>
+</body></html>
