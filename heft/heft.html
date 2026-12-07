@@ -33,12 +33,13 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 
 /* So liest du */
 .lead{font-size:12pt;line-height:1.5;color:#333;max-width:150mm;margin:0 0 10mm}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-bottom:9mm}
-.step>b{display:grid;place-items:center;width:9mm;height:9mm;border-radius:50%;background:var(--ink);color:#fff;font-size:11pt;margin-bottom:3.5mm}
-.step>p{font-size:10pt;line-height:1.4;color:#333;margin:3.5mm 0 0}
-.demo{border-radius:5mm;padding:4.5mm;min-height:42mm}
-.demo h5{font-size:10pt;margin:0 0 2mm;letter-spacing:-.01em}
-.demo p{font-size:10pt;line-height:1.4;margin:0}
+.steps{display:grid;gap:4.5mm;margin-bottom:9mm}
+.step{display:grid;grid-template-columns:9mm 100mm 1fr;gap:6mm;align-items:center}
+.step>b{display:grid;place-items:center;width:9mm;height:9mm;border-radius:50%;background:var(--ink);color:#fff;font-size:11pt}
+.step>p{font-size:11pt;line-height:1.4;color:#333;margin:0;font-weight:500}
+.demo{border-radius:5mm;padding:4.5mm;min-height:27mm}
+.demo h5{font-size:10.5pt;margin:0 0 2mm;letter-spacing:-.01em}
+.demo p{font-size:10.5pt;line-height:1.4;margin:0}
 .d1{background:var(--soft)}
 .d2{background:#8fcdf0}
 .d3{background:#fff;box-shadow:inset 0 0 0 .7mm var(--afd)}
