@@ -145,7 +145,7 @@ for i, d in enumerate(CARDS):
     <div class="box you"><h5>Was heißt das für dich?</h5><p>{esc(d["you"])}</p></div>
   </div>
   <div class="back">
-    <div class="btop"><span class="flip">{FLIP}Aufgedeckt: So steht’s im Programm</span><span class="pill grey">{sp}</span></div>
+    <div class="btop"><span class="flip">So steht’s im Programm</span><span class="pill grey">{sp}</span></div>
     <div class="quote">{quote}</div>
     {note}
     <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
