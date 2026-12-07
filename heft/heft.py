@@ -214,7 +214,7 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .demo h5{font-size:10.5pt;margin:0 0 2mm;letter-spacing:-.01em}
 .demo p{font-size:10.5pt;line-height:1.4;margin:0}
 .d1{background:var(--soft)}
-.d2{background:#ffe38a}
+.d2{background:#f8bd8c}
 .d3{background:#fff;box-shadow:inset 0 0 0 .7mm var(--afd)}
 .hint{font-size:10.5pt;line-height:1.5;background:var(--soft);border-radius:5mm;padding:5mm 6mm;margin-bottom:4mm}
 .hint.blue{background:#e3f4fc}
