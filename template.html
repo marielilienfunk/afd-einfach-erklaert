@@ -50,7 +50,9 @@
   .nav-note{font-size:12px;color:var(--muted)}
   .nav .btn-o{white-space:nowrap;flex:none}
   .nav-note b{font-weight:600;color:var(--ink)}
-  .poster-tag{position:absolute;right:30px;bottom:26px;font-size:12px;font-weight:600;background:#fff;color:#111;border-radius:999px;padding:6px 12px;transition:opacity .3s}
+  .poster-tag{position:absolute;right:30px;bottom:26px;font-size:11px;font-weight:500;background:rgba(255,255,255,.22);color:#fff;border-radius:999px;padding:4px 10px;transition:opacity .3s}
+  @keyframes peek{0%,72%,100%{--cut:64%}82%{--cut:56%}}
+  .poster:not(.open){animation:peek 5s ease-in-out 1.5s infinite}
   .poster.open .poster-tag{opacity:0}
   @property --cut{syntax:"<percentage>";inherits:true;initial-value:64%}
   .poster{--cut:64%}
@@ -58,6 +60,7 @@
   @media (hover:hover){
     .poster:hover{--cut:29%}
     .poster:hover .poster-tag{opacity:0}
+    .poster:hover{animation:none}
   }
 
   /* Toolbar */
@@ -156,7 +159,7 @@
   .about a{font-weight:600;color:#111}
   .about .small{font-size:12px;color:var(--muted);margin:24px 0 0 24px}
 
-  @media (prefers-reduced-motion:reduce){ .inner,.arrow,.more i,.flip-btn .fc{transition:none} .card.nudge .inner{animation:none} }
+  @media (prefers-reduced-motion:reduce){ .poster{animation:none!important} .inner,.arrow,.more i,.flip-btn .fc{transition:none} .card.nudge .inner{animation:none} }
   @media (max-width:900px){ .hero{grid-template-columns:1fr;gap:32px} .poster{order:-1} }
   @media (max-width:760px){
     .page{margin:0;border-radius:0}
