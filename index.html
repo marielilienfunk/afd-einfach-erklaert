@@ -48,17 +48,12 @@
     clip-path:polygon(0 var(--cut),calc(100% - var(--cut)) 100%,calc(62.5% - var(--cut) * .625) calc(37.5% + var(--cut) * .625));transition:clip-path .7s cubic-bezier(.3,.8,.2,1),opacity .15s;filter:drop-shadow(6px -6px 10px rgba(0,0,0,.25))}
   .poster-tag{position:absolute;right:30px;bottom:26px;font-size:12px;font-weight:600;background:#fff;color:#111;border-radius:999px;padding:6px 12px;transition:opacity .3s}
   .poster.open .poster-tag{opacity:0}
-  .swoosh{position:absolute;left:27%;bottom:25%;width:25cqw;height:13.9cqw;transition:opacity .3s .7s,transform .4s .7s}
-  .swoosh-img{object-fit:contain;z-index:1}
-  .swoosh-img + svg.swoosh{display:none}
-  .poster.open .swoosh{opacity:0;transform:translate(10%,-10%);transition:opacity .2s,transform .3s}
   @property --cut{syntax:"<percentage>";inherits:true;initial-value:64%}
   .poster{--cut:64%}
   .poster{transition:--cut .7s cubic-bezier(.3,.8,.2,1)}
   @media (hover:hover){
     .poster:hover{--cut:29%}
     .poster:hover .poster-tag{opacity:0}
-    .poster:hover .swoosh{opacity:0;transform:translate(10%,-10%);transition:opacity .2s,transform .3s}
   }
 
   /* Toolbar */
@@ -219,8 +214,6 @@
       <b>Zeit für<br>Deutschland.</b>
     </div>
     <div class="flap"></div>
-    <img class="swoosh swoosh-img" src="afd-pfeil.png" alt="" aria-hidden="true" onerror="this.remove()">
-    <svg class="swoosh" viewBox="0 0 100 70" aria-hidden="true"><path d="M6 32C3 58 42 72 73 40L65 32C46 51 20 50 6 32Z" fill="#e30613"/><path d="M97 12 60 25 83 48Z" fill="#e30613" stroke="#e30613" stroke-width="3" stroke-linejoin="round"/></svg>
     <span class="poster-tag">Ecke abziehen ↗</span>
   </div>
 </header>
