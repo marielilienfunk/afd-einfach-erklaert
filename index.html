@@ -46,6 +46,9 @@
   .cover b{font-size:clamp(44px,5.6vw,80px);line-height:.98;letter-spacing:-.055em;font-weight:600;margin-top:3%}
   .flap{position:absolute;inset:0;pointer-events:none;background:linear-gradient(225deg,#e9f6fd 0%,#bfe3f6 45%,#8fcdee 100%);
     clip-path:polygon(0 var(--cut),calc(100% - var(--cut)) 100%,calc(62.5% - var(--cut) * .625) calc(37.5% + var(--cut) * .625));transition:clip-path .7s cubic-bezier(.3,.8,.2,1),opacity .15s;filter:drop-shadow(6px -6px 10px rgba(0,0,0,.25))}
+  .nav-note{font-size:12px;color:var(--muted)}
+  .nav .btn-o{white-space:nowrap;flex:none}
+  .nav-note b{font-weight:600;color:var(--ink)}
   .poster-tag{position:absolute;right:30px;bottom:26px;font-size:12px;font-weight:600;background:#fff;color:#111;border-radius:999px;padding:6px 12px;transition:opacity .3s}
   .poster.open .poster-tag{opacity:0}
   @property --cut{syntax:"<percentage>";inherits:true;initial-value:64%}
@@ -186,6 +189,7 @@
 <div class="page">
 
 <nav class="nav" aria-label="Seite">
+  <span class="nav-note">Kritische Einordnung · <b>kein Angebot der AfD</b></span>
   <span class="grow"></span>
   <a class="btn-o" href="https://www.afd.de/wp-content/uploads/2025/02/AfD_Bundestagswahlprogramm2025_web.pdf" target="_blank" rel="noopener">
     <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6z M14 2v6h6" stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
@@ -249,7 +253,7 @@
       <p><a href="https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/" target="_blank" rel="noopener">Die AfD erklärt von der Bundeszentrale für politische Bildung ↗</a></p>
     </div>
   </div>
-  <p class="small">Diese Seite ist eine kritische Einordnung und kein Angebot der AfD.</p>
+  <p class="small">Diese Seite ist eine kritische Einordnung und kein Angebot der AfD. · <a href="datenschutz.html" style="color:inherit">Datenschutz</a></p>
 </section>
 
 </div>
