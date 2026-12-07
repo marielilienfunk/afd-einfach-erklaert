@@ -257,7 +257,7 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .btop{display:flex;justify-content:space-between;align-items:center;margin-bottom:3.5mm}
 .flip{display:inline-flex;align-items:center;gap:2mm;font-size:9.5pt;font-weight:600;color:var(--afd)}
 .flip svg{width:4mm;height:4mm}
-.quote{font-size:12pt;line-height:1.45;letter-spacing:-.01em;font-weight:500}
+.quote{font-size:10.5pt;line-height:1.5;font-weight:400}
 .quote p{margin:0 0 .5em}
 .quote p:first-child::before{content:"„"}
 .quote p:last-child::after{content:"“"}
