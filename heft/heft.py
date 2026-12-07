@@ -89,7 +89,6 @@ how = f'''
     <div class="lg"><span class="sym"><span class="mk">Wort</span></span><span class="eq">=</span><p>Die wichtigsten Wörter im Originaltext sind <b>gelb markiert</b>.</p></div>
     <div class="lg"><span class="sym"><span class="gp">[…]</span></span><span class="eq">=</span><p>Hier haben wir das Zitat <b>gekürzt</b>.</p></div>
   </div>
-  <div class="hint blue"><b>Für Schule und Gruppen:</b> Jede Seite steht für sich. Ihr könnt einzelne Seiten ausdrucken, verteilen und darüber reden. Fragen dazu findet ihr auf der letzten Seite.</div>
   {foot(2)}
 </section>'''
 
