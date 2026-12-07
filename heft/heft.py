@@ -83,7 +83,7 @@ how = f'''
   <div class="steps">
     <div class="step"><b>1</b><div class="demo d1"><h5>Was will die AfD?</h5><p>Die Forderung in einfachen Worten.</p></div><p>Erst lesen, worum es geht.</p></div>
     <div class="step"><b>2</b><div class="demo d2"><h5>Was heißt das für dich?</h5><p>Was sich für dich, deine Familie oder Freunde ändern würde.</p></div><p>Dann überlegen, wen es trifft.</p></div>
-    <div class="step"><b>3</b><div class="demo d3"><h5>Aufgedeckt · S. 101</h5><p>„… heißt <mark>Remigration</mark> …“</p></div><p>Zum Schluss selbst prüfen: Das steht wirklich so drin.</p></div>
+    <div class="step"><b>3</b><div class="demo d3"><h5>So steht’s im Programm · S. 101</h5><p>„… heißt <mark>Remigration</mark> …“</p></div><p>Zum Schluss selbst prüfen: Das steht wirklich so drin.</p></div>
   </div>
   <div class="legend"><h5>Zeichenerklärung</h5>
     <div class="lg"><span class="sym"><span class="mk">Wort</span></span><span class="eq">=</span><p>Die wichtigsten Wörter im Originaltext sind <b>gelb markiert</b>.</p></div>
@@ -155,23 +155,35 @@ for i, d in enumerate(CARDS):
 
 # ---------- Schlussseite ----------
 last_n = first_card_page + len(CARDS)
+BPB = "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/"
+url = lambda u: esc(u.split("://", 1)[1].rstrip("/")).replace("/", "/<wbr>")
+info = f'''
+<section class="pg info">
+  <span class="kicker">Über dieses Heft</span>
+  <h2 class="big">Woher kommt<br>das alles?</h2>
+  <div class="ibox"><h4>Steht das wirklich so drin?</h4><p>Ja. Jedes Zitat ist <b>wörtlich</b> aus dem „Programm der Alternative für Deutschland für die Wahl zum 21. Deutschen Bundestag“. Die AfD hat es am 11. und 12. Januar 2025 in Riesa beschlossen. Bei jedem Zitat steht die Seitenzahl im Original.</p></div>
+  <div class="ibox"><h4>Was ist von uns?</h4><p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Übersetzung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden. Wo das Original gekürzt ist, steht […].</p></div>
+  <div class="ibox"><h4>Selbst nachlesen</h4>
+    <div class="lnk"><span>Das ganze Wahlprogramm (PDF, afd.de)</span><a href="{PDF}">{url(PDF)}</a></div>
+    <div class="lnk"><span>Die AfD erklärt von der Bundeszentrale für politische Bildung</span><a href="{BPB}">{url(BPB)}</a></div>
+    <div class="lnk"><span>Alle Karten online</span><a href="https://{SITE}">{esc(SITE)}</a></div>
+  </div>
+  <p class="small">Dieses Heft ist eine kritische Einordnung und kein Angebot der AfD. Weitergeben und Ausdrucken ausdrücklich erwünscht.</p>
+  {foot(last_n)}
+</section>'''
+
 end = f'''
 <section class="pg end">
-  <span class="kicker">Zum Weiterdenken</span>
+  <span class="kicker ex">Optional · Übung mit Kindern und Jugendlichen</span>
   <h2 class="big">Und jetzt?</h2>
+  <p class="intro">Du möchtest das Heft mit Kindern oder Jugendlichen besprechen – in der Familie, im Jugendtreff oder in der Schule? Diese vier Fragen eignen sich als Einstieg ins Gespräch.</p>
   <div class="qs">
     <div class="q"><b>1</b><p>Welche Forderung hat dich am meisten überrascht? Warum?</p></div>
     <div class="q"><b>2</b><p>Sucht euch eine Seite aus: Wen in eurer Klasse, Familie oder Nachbarschaft würde diese Forderung betreffen?</p></div>
     <div class="q"><b>3</b><p>Lest das Zitat laut vor. Hättet ihr es ohne die Erklärung genauso verstanden?</p></div>
     <div class="q"><b>4</b><p>Vergleicht eine Forderung mit dem, was eine andere Partei zum selben Thema schreibt.</p></div>
   </div>
-  <div class="cols3">
-    <div class="box"><h4>Steht das wirklich so drin?</h4><p>Ja. Jedes Zitat ist <b>wörtlich</b> aus dem „Programm der Alternative für Deutschland für die Wahl zum 21. Deutschen Bundestag“. Die AfD hat es am 11. und 12. Januar 2025 in Riesa beschlossen. Bei jedem Zitat steht die Seitenzahl.</p></div>
-    <div class="box"><h4>Was ist von uns?</h4><p>Die einfache Erklärung und „Was heißt das für dich?“ sind unsere Übersetzung und Einordnung. Sie zeigen, was die Forderungen für einzelne Menschen in Deutschland bedeuten würden, wenn sie umgesetzt werden.</p></div>
-    <div class="box"><h4>Selbst nachlesen</h4><p><a href="{PDF}">Das ganze Wahlprogramm (PDF, afd.de) ↗</a></p><p><a href="https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/">Die AfD erklärt von der Bundeszentrale für politische Bildung ↗</a></p><p><a href="https://{SITE}">Alle Karten online: {SITE} ↗</a></p></div>
-  </div>
-  <p class="small">Dieses Heft ist eine kritische Einordnung und kein Angebot der AfD. Weitergeben, ausdrucken und im Unterricht verwenden ausdrücklich erwünscht.</p>
-  {foot(last_n)}
+  {foot(last_n + 1)}
 </section>'''
 
 CSS = r'''
@@ -272,6 +284,14 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .q b{flex:none;display:grid;place-items:center;width:8mm;height:8mm;border-radius:50%;background:var(--marker);font-size:10pt}
 .q p{margin:0;font-size:11pt;line-height:1.45;font-weight:500}
 .cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.kicker.ex{background:var(--marker)}
+.intro{font-size:12pt;line-height:1.5;max-width:150mm;margin:0 0 8mm;color:#333}
+.ibox{border-radius:6mm;box-shadow:inset 0 0 0 .3mm #ddd;padding:6mm 7mm;margin-bottom:4mm}
+.ibox h4{font-size:15pt;letter-spacing:-.03em;margin:0 0 2.5mm;line-height:1.1}
+.ibox p{font-size:10.5pt;line-height:1.5;color:#333;margin:0}
+.lnk{margin-top:3.5mm}
+.lnk span{display:block;font-size:10.5pt;font-weight:600}
+.lnk a{display:block;font-size:9.5pt;color:#444;text-decoration:none;margin-top:.6mm;word-break:break-word}
 .end .box{background:#fff;box-shadow:inset 0 0 0 .3mm #ddd}
 .end h4{font-size:13pt;letter-spacing:-.03em;margin:0 0 2.5mm;line-height:1.1}
 .end .box p{font-size:9pt;line-height:1.45;color:#444;margin:0 0 2mm}
@@ -283,7 +303,7 @@ doc = f'''<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <title>Was will die AfD wirklich? – Das Wahlprogramm einfach erklärt</title>
 <style>{CSS}</style></head><body>
-{cover}{how}{toc}{"".join(pages)}{end}
+{cover}{how}{toc}{"".join(pages)}{info}{end}
 </body></html>'''
 open(out_path, "w").write(doc)
-print("pages:", last_n)
+print("pages:", last_n + 1)
