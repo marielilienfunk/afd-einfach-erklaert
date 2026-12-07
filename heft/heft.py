@@ -252,7 +252,7 @@ h2.big{font-size:40pt;line-height:.98;letter-spacing:-.05em;font-weight:600;marg
 .box p{margin:0;font-size:10.5pt;line-height:1.5}
 .simple{background:var(--soft);color:#333}
 .you{background:var(--bg)}
-.you p{font-weight:500;color:#111}
+.you p{font-weight:400;color:#111}
 .back{margin-top:4mm;border-radius:6mm;box-shadow:inset 0 0 0 .7mm var(--afd);padding:6mm 7mm}
 .btop{display:flex;justify-content:space-between;align-items:center;margin-bottom:3.5mm}
 .flip{display:inline-flex;align-items:center;gap:2mm;font-size:9.5pt;font-weight:600;color:var(--afd)}
