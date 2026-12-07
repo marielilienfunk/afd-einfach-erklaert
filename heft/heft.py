@@ -148,7 +148,7 @@ for i, d in enumerate(CARDS):
     <div class="btop"><span class="flip">{FLIP}Aufgedeckt: So steht’s im Programm</span><span class="pill grey">{sp}</span></div>
     <div class="quote">{quote}</div>
     {note}
-    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span><a href="{PDF}#page={d["pdfpage"]}">Im Original prüfen ↗</a></div>
+    <div class="src"><span>Wörtlich zitiert aus dem AfD-Wahlprogramm 2025</span></div>
   </div>
   {foot(n)}
 </section>''')
